@@ -2,9 +2,23 @@ import { defineConfig, fontProviders } from 'astro/config';
 import react from '@astrojs/react';
 import tailwindcss from '@tailwindcss/vite';
 
+function resolveSiteUrl(rawUrl) {
+  const fallback = 'https://solanadelmar.example';
+  const trimmed = rawUrl?.trim();
+  if (!trimmed) return fallback;
+  const withProtocol = /^https?:\/\//i.test(trimmed)
+    ? trimmed
+    : `https://${trimmed}`;
+  try {
+    return new URL(withProtocol).toString();
+  } catch {
+    return fallback;
+  }
+}
+
 export default defineConfig({
   // Temporary site URL; replace once final production domain is acquired and configured
-  site: process.env.PUBLIC_SITE_URL ?? 'https://solanadelmar.example',
+  site: resolveSiteUrl(process.env.PUBLIC_SITE_URL),
   output: 'static',
   i18n: {
     defaultLocale: 'en',
