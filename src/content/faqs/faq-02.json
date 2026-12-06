@@ -1,0 +1,12 @@
+{
+  "id": "faq-02-treatwell-booking-steps",
+  "order": 2,
+  "question": {
+    "en": "How do I make sure I am booking directly with Solana on Treatwell for Prenzlauer Berg?",
+    "de": "Wie stelle ich sicher, dass ich bei Treatwell für Prenzlauer Berg direkt bei Solana buche?"
+  },
+  "answer": {
+    "en": "Unframed uses Treatwell with a multi-tier team. To book with me: 1. Select your desired service from the German menu (e.g. 'mit BIAB/Builder Gel' or 'mit Gellack'). 2. In the modal titled 'EXPERTEN WÄHLEN', select the tier 'Nail Artist' (do not pick 'Senior Nail Artist') and tap 'Hinzufügen'. 3. Select 'Solana' by name.",
+    "de": "Unframed nutzt Treatwell mit mehreren Team-Stufen. Um direkt bei mir zu buchen: 1. Wähle deinen Service im Menü (z. B. „mit BIAB/Builder Gel“ oder „mit Gellack“). 2. Wähle im Fenster „EXPERTEN WÄHLEN“ die Stufe „Nail Artist“ (nicht „Senior Nail Artist“) und klicke auf „Hinzufügen“. 3. Wähle namentlich „Solana“ aus."
+  }
+}

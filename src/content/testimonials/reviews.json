@@ -1,0 +1,92 @@
+[
+  {
+    "id": "r01-catherine-muller",
+    "clientName": "Catherine Müller",
+    "neighborhood": "Charlottenburg",
+    "studioName": "Bravas Nails",
+    "source": "Google Maps",
+    "rating": 5,
+    "serviceLabel": "BIAB / Gel Maniküre",
+    "quote": {
+      "en": "Highly recommend Sol! Her nail work is stunning. She’s meticulous, gentle, and achieved a flawless finish. Very professional, kind, and punctual.",
+      "de": "Ich kann Sol wärmstens empfehlen! Ihre Arbeit ist beeindruckend. Sie arbeitet akribisch, sanft und erzielt ein makelloses Ergebnis. Sehr professionell, herzlich und pünktlich."
+    },
+    "featured": true,
+    "order": 1
+  },
+  {
+    "id": "r02-raquel",
+    "clientName": "Raquel",
+    "neighborhood": "Prenzlauer Berg",
+    "studioName": "Unframed",
+    "source": "Treatwell",
+    "rating": 5,
+    "serviceLabel": "Gel Maniküre",
+    "quote": {
+      "en": "You feel welcomed right away. Solana did my nails so nicely that I'm coming back!",
+      "de": "Man fühlt sich sofort willkommen. Solana hat meine Nägel so schön gemacht, dass ich auf jeden Fall wiederkomme!"
+    },
+    "featured": true,
+    "order": 2
+  },
+  {
+    "id": "r03-sopio-natsvlishvili",
+    "clientName": "Sopio Natsvlishvili",
+    "neighborhood": "Charlottenburg",
+    "studioName": "Bravas Nails",
+    "source": "Google Maps",
+    "rating": 5,
+    "serviceLabel": "Maniküre / Shellac",
+    "quote": {
+      "en": "Sol was amazing, friendly and kind! I am super happy with my nails. Hygiene is very important to me and I felt great — will come back for sure!",
+      "de": "Sol war großartig, freundlich und herzlich! Ich bin super glücklich mit meinen Nägeln. Hygiene ist mir sehr wichtig und ich habe mich rundum wohlgefühlt – komme sicher wieder!"
+    },
+    "featured": true,
+    "order": 3
+  },
+  {
+    "id": "r04-maria",
+    "clientName": "Maria",
+    "neighborhood": "Prenzlauer Berg",
+    "studioName": "Unframed",
+    "source": "Treatwell",
+    "rating": 5,
+    "serviceLabel": "Gel Maniküre",
+    "quote": {
+      "en": "Super service — Solana even asked in advance what I would like for my next appointment so she could prepare accordingly. Highly recommended!",
+      "de": "Super Service – es wurde sogar schon nachgefragt, was ich mir für meinen nächsten Termin wünsche, um entsprechend vorbereitet zu sein. Sehr zu empfehlen!"
+    },
+    "featured": true,
+    "order": 4
+  },
+  {
+    "id": "r05-nevena-ilic",
+    "clientName": "Nevena Ilic",
+    "neighborhood": "Charlottenburg",
+    "studioName": "Bravas Nails",
+    "source": "Google Maps",
+    "rating": 5,
+    "serviceLabel": "Gel Manicure",
+    "quote": {
+      "en": "I came for a manicure and had a great treatment from Sol! She did it perfectly with attention to every detail. I'm coming back!",
+      "de": "Ich war zur Maniküre da und hatte eine großartige Behandlung bei Sol! Sie hat es perfekt und mit Liebe zum Detail gemacht. Ich komme wieder!"
+    },
+    "featured": true,
+    "order": 5
+  },
+  {
+    "id": "r06-thamani",
+    "clientName": "Thamani",
+    "neighborhood": "Prenzlauer Berg",
+    "studioName": "Unframed",
+    "source": "Treatwell",
+    "rating": 5,
+    "serviceLabel": "Gel Pediküre",
+    "quote": {
+      "en": "Solana worked very cleanly and carefully, and I felt completely comfortable. Clear recommendation!",
+      "de": "Solana hat sehr sauber & vorsichtig gearbeitet & ich habe mich sehr wohlgefühlt. Klare Empfehlung :)"
+    },
+    "featured": true,
+    "order": 6
+  }
+]

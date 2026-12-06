@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-canvas: oklch(0.9659 0.0405 105.62);      /* #F7F6D7 - Ivory Base */
+  --color-surface: oklch(0.9859 0.0145 102.45);     /* #FCFBF0 - Ivory Light */
+  --color-blush: oklch(0.8173 0.0740 352.24);       /* #EAB0C8 - Faded Rose */
+  --color-blush-soft: oklch(0.9189 0.0320 350.26);  /* #F6DCE7 - Soft Blush */
+  --color-brand: oklch(0.3722 0.1151 2.44);         /* #6E1E3B - Dried Plum */
+  --color-brand-hover: oklch(0.3088 0.0951 2.21);   /* #54152C - Plum Dark */
+  --color-ink: oklch(0.2061 0.0533 0.78);           /* #2A0B16 - Deep Plum Ink */
+  --color-muted: oklch(0.3837 0.0500 356.29);       /* #593844 - Muted Plum */
+  --color-accent: oklch(0.8473 0.1427 115.60);      /* #C9D863 - Lime Green */
+  --color-accent-hover: oklch(0.7988 0.1503 116.44);/* #B8C94B - Lime Dark */
+
+  --font-display: var(--font-bricolage-grotesque), system-ui, sans-serif;
+  --font-sans: var(--font-manrope), system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    color: var(--color-brand);
+  }
+}

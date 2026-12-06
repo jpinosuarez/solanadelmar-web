@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "title": "Solana del Mar — Nageldesignerin Berlin | BIAB, Gel & Gel-X",
+    "description": "Freie Nageldesignerin in Berlin (Charlottenburg & Prenzlauer Berg). BIAB, Gellack/Shellac und Gel-X-Verlängerungen mit penibler Hygiene und Nail-First-Care.",
+    "ogLocale": "de_DE"
+  },
+  "brand": {
+    "name": "Solana del Mar",
+    "tagline": "Nagelpflege steht immer an erster Stelle.",
+    "location": "Berlin"
+  },
+  "nav": {
+    "home": "Start",
+    "book": "Buchen",
+    "about": "Über mich",
+    "services": "Leistungen"
+  },
+  "hero": {
+    "eyebrow": "Berlin · Charlottenburg & Prenzlauer Berg",
+    "title": "Editoriale Nagelkunst mit Nail-First-Care.",
+    "subtitle": "BIAB, Gellack/Shellac & Gel-X-Verlängerungen mit penibler Hygiene und 7 Jahren Präzision.",
+    "primaryCta": "Termin buchen",
+    "secondaryCta": "Per WhatsApp fragen"
+  },
+  "tokens": {
+    "heading": "Kontrast-Token-Smoke-Test",
+    "description": "OKLCH-semantische Tokens auf ihren zugelassenen WCAG-Paaren, mit selbst gehosteter Display-Schrift Bricolage Grotesque.",
+    "canvas": "Ivory Canvas",
+    "surface": "Ivory Light Surface",
+    "blush": "Faded Rose Blush",
+    "blushSoft": "Soft Blush",
+    "accent": "Lime Accent",
+    "brand": "Dried Plum Brand",
+    "ink": "Deep Plum Ink",
+    "muted": "Muted Plum",
+    "onDark": "Auf dunklem Plum / Ink"
+  },
+  "footer": {
+    "notice": "Buchungen laufen über die eigene Plattform des jeweiligen Partnerstudios (EasyWeek & Treatwell).",
+    "impressum": "Impressum",
+    "datenschutz": "Datenschutz",
+    "skipLink": "Zum Inhalt springen"
+  }
+}
