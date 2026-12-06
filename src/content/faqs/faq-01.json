@@ -1,0 +1,12 @@
+{
+  "id": "faq-01-locations-schedule",
+  "order": 1,
+  "question": {
+    "en": "Where and on which days can I book an appointment with you in Berlin?",
+    "de": "Wo und an welchen Tagen kann ich einen Termin bei dir in Berlin buchen?"
+  },
+  "answer": {
+    "en": "I work independently across two partner studios: Bravas Nails in Charlottenburg and Unframed in Prenzlauer Berg. Because my weekly schedule adjusts to demand, days rotate. You can check live open slots anytime by selecting your preferred neighborhood through the booking router on this page.",
+    "de": "Ich arbeite selbstständig in zwei Partnerstudios: bei Bravas Nails in Charlottenburg und Unframed in Prenzlauer Berg. Da sich meine Wochenplanung flexibel anpasst, variieren die Tage. Du kannst freie Termine jederzeit live prüfen, indem du oben dein Wunschviertel auswählst."
+  }
+}

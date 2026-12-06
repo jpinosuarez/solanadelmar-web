@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "title": "Solana del Mar — Berlin Nail Artist | BIAB, Gel Polish & Gel-X",
+    "description": "Freelance nail artist in Berlin (Charlottenburg & Prenzlauer Berg). BIAB, Gellack/Shellac and Gel-X extensions with meticulous hygiene and nail-first care.",
+    "ogLocale": "en_GB"
+  },
+  "brand": {
+    "name": "Solana del Mar",
+    "tagline": "Nail care always comes first.",
+    "location": "Berlin"
+  },
+  "nav": {
+    "home": "Home",
+    "book": "Book",
+    "about": "About",
+    "services": "Services"
+  },
+  "hero": {
+    "eyebrow": "Berlin · Charlottenburg & Prenzlauer Berg",
+    "title": "Editorial nail artistry, nail-first care.",
+    "subtitle": "BIAB, Gellack/Shellac & Gel-X extensions crafted with meticulous hygiene and 7 years of precision.",
+    "primaryCta": "Book a session",
+    "secondaryCta": "Ask on WhatsApp"
+  },
+  "tokens": {
+    "heading": "Contrast token smoke test",
+    "description": "OKLCH semantic tokens rendered on their approved WCAG pairs, with self-hosted Bricolage Grotesque display type.",
+    "canvas": "Ivory canvas",
+    "surface": "Ivory light surface",
+    "blush": "Faded rose blush",
+    "blushSoft": "Soft blush",
+    "accent": "Lime accent",
+    "brand": "Dried plum brand",
+    "ink": "Deep plum ink",
+    "muted": "Muted plum",
+    "onDark": "On dark plum / ink"
+  },
+  "footer": {
+    "notice": "Bookings open on each partner studio's own platform (EasyWeek & Treatwell).",
+    "impressum": "Impressum",
+    "datenschutz": "Datenschutz",
+    "skipLink": "Skip to content"
+  }
+}

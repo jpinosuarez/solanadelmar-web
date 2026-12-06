@@ -1,0 +1,91 @@
+---
+import { Font } from 'astro:assets';
+import '../../styles/global.css';
+import { getUI, type Locale } from '../../i18n/ui';
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'en' } = Astro.props;
+const ui = getUI(locale);
+
+const site = Astro.site ?? new URL('https://solanadelmar.example');
+const enUrl = new URL('/', site);
+const deUrl = new URL('/de/', site);
+const canonical = locale === 'en' ? enUrl : deUrl;
+const otherUrl = locale === 'en' ? deUrl : enUrl;
+const otherLocaleCode = locale === 'en' ? 'DE' : 'EN';
+
+const tokenSwatches = [
+  { key: 'canvas', classes: 'bg-canvas text-ink' },
+  { key: 'surface', classes: 'bg-surface text-brand' },
+  { key: 'blush', classes: 'bg-blush text-ink' },
+  { key: 'blushSoft', classes: 'bg-blush-soft text-muted' },
+  { key: 'accent', classes: 'bg-accent text-ink' },
+  { key: 'brand', classes: 'bg-brand text-canvas' },
+  { key: 'ink', classes: 'bg-ink text-accent' },
+] as const;
+---
+
+<!DOCTYPE html>
+<html lang={locale}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="generator" content={Astro.generator} />
+    <meta name="description" content={ui.meta.description} />
+    <title>{ui.meta.title}</title>
+    <link rel="canonical" href={canonical.href} />
+    <link rel="alternate" hreflang="en" href={enUrl.href} />
+    <link rel="alternate" hreflang="de" href={deUrl.href} />
+    <link rel="alternate" hreflang="x-default" href={enUrl.href} />
+    <Font cssVariable="--font-bricolage-grotesque" preload />
+    <Font cssVariable="--font-manrope" preload />
+  </head>
+  <body class="min-h-screen bg-canvas font-sans text-ink">
+    <a
+      href="#main"
+      class="sr-only focus-visible:not-sr-only focus-visible:absolute focus-visible:left-4 focus-visible:top-4 focus-visible:z-10 focus-visible:rounded-full focus-visible:bg-brand focus-visible:px-4 focus-visible:py-2 focus-visible:text-canvas focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+    >
+      {ui.footer.skipLink}
+    </a>
+
+    <main id="main" class="mx-auto max-w-5xl px-6 py-16">
+      <header class="space-y-4">
+        <p class="text-sm font-semibold uppercase tracking-[0.2em] text-muted">{ui.hero.eyebrow}</p>
+        <h1 class="font-display text-4xl font-extrabold leading-tight text-brand sm:text-5xl md:text-6xl">
+          {ui.brand.name}
+        </h1>
+        <p class="max-w-2xl text-lg text-ink">{ui.hero.title}</p>
+        <p class="max-w-2xl text-base text-muted">{ui.hero.subtitle}</p>
+      </header>
+
+      <section class="mt-12 space-y-3" aria-labelledby="tokens-heading">
+        <h2 id="tokens-heading" class="font-display text-3xl font-bold text-brand">{ui.tokens.heading}</h2>
+        <p class="text-base text-muted">{ui.tokens.description}</p>
+
+        <ul class="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4">
+          {
+            tokenSwatches.map((swatch) => (
+              <li class={`${swatch.classes} rounded-lg border border-brand px-4 py-6 text-sm font-semibold`}>
+                <span class="block text-xs uppercase tracking-widest opacity-80">{swatch.key}</span>
+                <span class="mt-1 block text-base">{ui.tokens[swatch.key]}</span>
+              </li>
+            ))
+          }
+        </ul>
+      </section>
+
+      <footer class="mt-12 flex flex-wrap items-center gap-3">
+        <a
+          href={otherUrl.href}
+          class="rounded-full bg-accent px-5 py-2 text-sm font-semibold text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+        >
+          {otherLocaleCode}
+        </a>
+        <p class="text-sm text-muted">{ui.footer.notice}</p>
+      </footer>
+    </main>
+  </body>
+</html>
