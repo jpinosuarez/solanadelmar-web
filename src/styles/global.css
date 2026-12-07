@@ -31,7 +31,8 @@
   /* Prevent any horizontal viewport overflow. Use `clip` (not `hidden`) so the
      sticky Navbar keeps working — `hidden` would create a scroll container. */
   html,
-  body {
+  body,
+  main {
     overflow-x: clip;
     max-width: 100%;
   }
