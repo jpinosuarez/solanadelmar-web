@@ -13,7 +13,7 @@ const ui = getUI(locale);
 ---
 
 <section
-  class="relative overflow-hidden bg-canvas pt-8 pb-16 md:pt-14 md:pb-24"
+  class="relative overflow-hidden bg-canvas pt-6 pb-14 md:pt-10 md:pb-20"
   aria-labelledby="hero-heading"
 >
   <div class="mx-auto grid max-w-6xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-8">
@@ -59,7 +59,7 @@ const ui = getUI(locale);
 
     <!-- Editorial collage column -->
     <div class="order-2 lg:col-span-5">
-      <div class="relative mx-auto w-full max-w-[335px] sm:max-w-[360px] lg:max-w-[460px]">
+      <div class="relative mx-auto w-full max-w-[335px] sm:max-w-[360px] lg:max-w-[390px]">
         <!-- Decorative organic blob (kept inside the overflow-hidden section) -->
         <svg
           aria-hidden="true"
@@ -73,18 +73,21 @@ const ui = getUI(locale);
           />
         </svg>
 
-        <!-- Main portrait placeholder -->
+        <!-- Main portrait placeholder (tinted editorial gradient) -->
         <div
           data-photo-slot="hero-portrait"
-          class="relative aspect-[3/4] w-full overflow-hidden rounded-3xl border border-ink bg-surface"
+          class="relative ml-auto aspect-[3/4] w-[78%] overflow-hidden rounded-3xl border border-ink bg-gradient-to-br from-blush-soft via-surface to-blush/40"
         >
-          <div class="absolute inset-0 flex flex-col justify-between p-5">
+          <div class="absolute inset-0 flex flex-col p-5">
             <span
-              class="inline-flex w-fit items-center rounded-full border border-brand/20 bg-canvas px-2.5 py-0.5 text-[0.6rem] font-semibold uppercase tracking-[0.14em] text-muted"
+              class="self-end inline-flex items-center rounded-full border border-brand/20 bg-canvas px-2.5 py-0.5 text-[0.6rem] font-semibold uppercase tracking-[0.14em] text-muted"
             >{ui.hero.collage.portraitTag}</span>
-            <div class="space-y-0.5">
+            <div class="my-auto px-4 text-center">
+              <div
+                class="mx-auto mb-3 flex h-16 w-16 items-center justify-center rounded-full border border-ink bg-brand font-display text-xl font-extrabold text-accent"
+              >SM</div>
               <p class="text-base font-extrabold text-brand">{ui.hero.collage.portraitLabel}</p>
-              <p class="text-[0.7rem] font-medium uppercase tracking-[0.12em] text-muted">
+              <p class="mt-0.5 text-[0.7rem] font-medium uppercase tracking-[0.12em] text-muted">
                 {ui.hero.collage.portraitSub}
               </p>
             </div>
@@ -94,7 +97,7 @@ const ui = getUI(locale);
         <!-- Overlapping bottom-left macro card -->
         <div
           data-photo-slot="hero-macro-biab"
-          class="absolute -bottom-6 -left-2 z-10 flex aspect-[4/5] w-32 flex-col justify-between overflow-hidden rounded-2xl border border-ink bg-surface p-3 sm:-left-4 sm:w-36"
+          class="relative z-10 -mt-24 flex aspect-[4/5] w-[50%] flex-col justify-between overflow-hidden rounded-2xl border border-ink bg-surface p-3"
         >
           <span
             class="inline-flex w-fit items-center rounded-full border border-brand/20 bg-canvas px-2 py-0.5 text-[0.58rem] font-semibold uppercase tracking-[0.12em] text-muted"
@@ -105,14 +108,14 @@ const ui = getUI(locale);
         <!-- Top-left accent detail card -->
         <div
           data-photo-slot="hero-macro-detail"
-          class="absolute -top-4 -left-3 z-10 flex h-28 w-28 flex-col justify-between overflow-hidden rounded-2xl border border-ink bg-brand p-3 text-canvas"
+          class="absolute left-0 top-5 z-10 flex h-28 w-28 flex-col justify-between overflow-hidden rounded-2xl border border-ink bg-brand p-3 text-canvas"
         >
           <SparkleIcon size={14} class="text-accent" />
           <p class="text-[0.7rem] font-semibold leading-tight">{ui.hero.collage.detailLabel}</p>
         </div>
 
         <!-- Full primary brand emblem -->
-        <LogoEmblem class="absolute -bottom-4 right-1 z-20 h-28 w-28" />
+        <LogoEmblem class="absolute -bottom-3 right-0 z-20 h-24 w-24 sm:h-28 sm:w-28" />
       </div>
     </div>
   </div>
