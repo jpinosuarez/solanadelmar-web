@@ -1,14 +1,11 @@
 import { defineConfig, fontProviders } from 'astro/config';
-import react from '@astrojs/react';
 import tailwindcss from '@tailwindcss/vite';
 
 function resolveSiteUrl(rawUrl) {
   const fallback = 'https://solanadelmar.example';
   const trimmed = rawUrl?.trim();
   if (!trimmed) return fallback;
-  const withProtocol = /^https?:\/\//i.test(trimmed)
-    ? trimmed
-    : `https://${trimmed}`;
+  const withProtocol = /^https?:\/\//i.test(trimmed) ? trimmed : `https://${trimmed}`;
   try {
     return new URL(withProtocol).toString();
   } catch {
@@ -27,13 +24,12 @@ export default defineConfig({
       prefixDefaultLocale: false
     }
   },
-  integrations: [
-    react()
-  ],
+  // React integration is intentionally DISABLED during Phase 2 (zero-JS core).
+  // Re-enable `react()` in Phase 3 when the two islands (PortfolioGallery,
+  // BookingRouterModal) are introduced.
+  integrations: [],
   vite: {
-    plugins: [
-      tailwindcss()
-    ]
+    plugins: [tailwindcss()]
   },
   fonts: [
     {

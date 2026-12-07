@@ -14,6 +14,8 @@ const isEn = locale === 'en';
 const homeHref = isEn ? '/' : '/de/';
 const enHref = '/';
 const deHref = '/de/';
+const localeRoot = isEn ? '/' : '/de/';
+const linkHref = (h: string) => (Astro.url.pathname === localeRoot ? h : localeRoot + h);
 
 const NAV_LINKS = [
   { href: '#portfolio', labelKey: 'portfolio' },
@@ -49,7 +51,7 @@ const langChipInactive = 'text-muted hover:bg-brand/5 hover:text-brand';
         NAV_LINKS.map((link) => (
           <li>
             <a
-              href={link.href}
+              href={linkHref(link.href)}
               class="text-sm font-semibold text-muted transition-colors duration-200 ease-out hover:text-brand focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand"
             >
               {ui.nav[link.labelKey]}
@@ -91,7 +93,7 @@ const langChipInactive = 'text-muted hover:bg-brand/5 hover:text-brand';
     {ui.nav.bookMobile}
     <SparkleIcon size={16} />
   </Button>
-  <Button variant="outline" href="#portfolio" class="min-h-[48px]">
+  <Button variant="outline" href={linkHref('#portfolio')} class="min-h-[48px]">
     {ui.nav.portfolio}
   </Button>
 </nav>

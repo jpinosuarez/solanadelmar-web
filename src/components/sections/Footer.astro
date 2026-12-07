@@ -1,0 +1,92 @@
+---
+import { getUI, type Locale } from '../../i18n/ui';
+import LogoEmblem from '../ui/LogoEmblem.astro';
+import SparkleIcon from '../ui/SparkleIcon.astro';
+import { buildWhatsAppUrl } from '../../lib/whatsapp';
+
+interface Props {
+  locale?: Locale;
+}
+
+// TODO(handles): replace placeholder Instagram/TikTok URLs (en.json/de.json footer.instagramUrl / footer.tiktokUrl) once Solana confirms her final handles.
+const { locale = 'en' } = Astro.props;
+const ui = getUI(locale);
+const isEn = locale === 'en';
+
+const homeHref = isEn ? '/' : '/de/';
+const linksHref = isEn ? '/links' : '/de/links';
+const whatsappUrl = buildWhatsAppUrl({ locale });
+const year = new Date().getFullYear();
+const copyright = ui.footer.copyright.replace('{year}', String(year));
+
+const exploreLinks = [
+  { href: `${homeHref === '/' ? '' : '/de'}/#portfolio`, label: ui.footer.portfolio },
+  { href: `${homeHref === '/' ? '' : '/de'}/#locations`, label: ui.footer.locations },
+  { href: `${homeHref === '/' ? '' : '/de'}/#about`, label: ui.footer.about },
+  { href: `${homeHref === '/' ? '' : '/de'}/#faq`, label: ui.footer.faq },
+];
+
+const linkClass =
+  'text-sm font-medium text-canvas/90 transition-colors duration-200 ease-out hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent';
+---
+
+<footer class="border-t border-blush/20 bg-ink pt-14 pb-28 text-canvas md:pb-14" aria-label={ui.footer.label}>
+  <div class="mx-auto grid max-w-6xl gap-10 px-4 sm:px-6 md:grid-cols-12">
+    <!-- Brand -->
+    <div class="md:col-span-4">
+      <a href={homeHref} class="inline-flex items-center gap-3 rounded-full focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent" aria-label={ui.brand.name}>
+        <LogoEmblem class="h-[72px] w-[72px] shrink-0" />
+        <span class="font-display text-lg font-extrabold uppercase leading-none tracking-[-0.02em] text-canvas">SOLANA DEL MAR</span>
+      </a>
+      <p class="mt-5 max-w-xs text-sm leading-relaxed text-canvas/80">{ui.footer.tagline}</p>
+    </div>
+
+    <!-- Explore -->
+    <nav class="md:col-span-3" aria-label={ui.footer.exploreLabel}>
+      <p class="font-sans text-xs font-bold uppercase tracking-[0.16em] text-blush">{ui.footer.exploreLabel}</p>
+      <ul class="mt-4 space-y-2.5">
+        {
+          exploreLinks.map((link) => (
+            <li><a href={link.href} class={linkClass}>{link.label}</a></li>
+          ))
+        }
+        <li><a href={linksHref} class={linkClass}>{ui.footer.linksHub}</a></li>
+      </ul>
+    </nav>
+
+    <!-- Social -->
+    <nav class="md:col-span-3" aria-label={ui.footer.socialLabel}>
+      <p class="font-sans text-xs font-bold uppercase tracking-[0.16em] text-blush">{ui.footer.socialLabel}</p>
+      <ul class="mt-4 space-y-2.5">
+        <li>
+          <a href={ui.footer.instagramUrl} target="_blank" rel="noopener noreferrer" class={`${linkClass} inline-flex items-center gap-1.5`}>
+            <SparkleIcon size={11} class="text-accent" />{ui.footer.instagram}
+          </a>
+        </li>
+        <li>
+          <a href={ui.footer.tiktokUrl} target="_blank" rel="noopener noreferrer" class={`${linkClass} inline-flex items-center gap-1.5`}>
+            <SparkleIcon size={11} class="text-accent" />{ui.footer.tiktok}
+          </a>
+        </li>
+        <li>
+          <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" class={`${linkClass} inline-flex items-center gap-1.5`}>
+            <SparkleIcon size={11} class="text-accent" />{ui.footer.whatsapp}
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Legal -->
+    <nav class="md:col-span-2" aria-label={ui.footer.legalLabel}>
+      <p class="font-sans text-xs font-bold uppercase tracking-[0.16em] text-blush">{ui.footer.legalLabel}</p>
+      <ul class="mt-4 space-y-2.5">
+        <li><a href="/impressum" class={linkClass}>{ui.footer.impressum}</a></li>
+        <li><a href="/datenschutz" class={linkClass}>{ui.footer.datenschutz}</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="mx-auto mt-12 max-w-6xl border-t border-blush/20 px-4 pt-6 sm:px-6">
+    <p class="text-xs text-canvas/60">{copyright}</p>
+  </div>
+</footer>
