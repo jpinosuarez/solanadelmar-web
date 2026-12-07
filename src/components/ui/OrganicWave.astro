@@ -1,0 +1,24 @@
+---
+interface Props {
+  variant?: 'top' | 'bottom';
+  /** Extra classes (position + fill color e.g. `absolute inset-x-0 bottom-0 text-canvas`). */
+  class?: string;
+}
+
+const { variant = 'bottom', class: className = '' } = Astro.props;
+
+const paths: Record<'top' | 'bottom', string> = {
+  bottom: 'M0,18 C240,34 480,-2 720,16 C960,34 1200,-2 1440,18 L1440,48 L0,48 Z',
+  top: 'M0,0 L1440,0 L1440,18 C1200,-2 960,34 720,16 C480,-2 240,34 0,18 Z',
+};
+---
+
+<svg
+  aria-hidden="true"
+  focusable="false"
+  viewBox="0 0 1440 48"
+  preserveAspectRatio="none"
+  class={`pointer-events-none block h-7 w-full md:h-11 ${className}`}
+>
+  <path d={paths[variant]} fill="currentColor" />
+</svg>

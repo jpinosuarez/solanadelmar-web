@@ -1,0 +1,41 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getUI } from '../i18n/ui';
+
+const ui = getUI('de');
+const legal = ui.legal;
+const d = legal.datenschutz;
+
+const sections = [
+  { h: d.controllerHeading, b: d.controllerBody },
+  { h: d.hostingHeading, b: d.hostingBody },
+  { h: d.fontsHeading, b: d.fontsBody },
+  { h: d.cookiesHeading, b: d.cookiesBody },
+  { h: d.mapsHeading, b: d.mapsBody },
+  { h: d.externalHeading, b: d.externalBody },
+  { h: d.rightsHeading, b: d.rightsBody },
+];
+---
+
+<BaseLayout locale="de" path="/datenschutz" title={`${legal.datenschutzTitle} — ${ui.brand.name}`} description={legal.datenschutzSubtitle}>
+  <div class="mx-auto max-w-3xl px-4 py-16 sm:px-6 md:py-24">
+    <article class="rounded-3xl border border-brand/20 bg-surface p-6 sm:p-8">
+      <p class="text-xs font-semibold uppercase tracking-[0.14em] text-muted">{legal.datenschutzSubtitle}</p>
+      <h1 class="mt-2 font-display text-[2rem] font-extrabold tracking-[-0.02em] text-brand md:text-4xl">{legal.datenschutzTitle}</h1>
+      <p class="mt-2 text-xs text-muted">{legal.updated}</p>
+
+      <p class="mt-5 rounded-2xl border border-blush/40 bg-blush-soft px-4 py-3 text-sm font-semibold text-ink">{legal.pendingNotice}</p>
+
+      <div class="mt-8 space-y-6">
+        {
+          sections.map((section) => (
+            <div>
+              <h2 class="font-sans text-base font-bold text-brand">{section.h}</h2>
+              <p class="mt-1.5 text-sm leading-relaxed text-muted">{section.b}</p>
+            </div>
+          ))
+        }
+      </div>
+    </article>
+  </div>
+</BaseLayout>

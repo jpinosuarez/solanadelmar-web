@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getUI } from '../i18n/ui';
+
+const ui = getUI('de');
+const legal = ui.legal;
+
+const fields = [
+  { label: legal.impressum.nameLabel, value: legal.impressum.nameValue },
+  { label: legal.impressum.addressLabel, value: legal.impressum.addressValue },
+  { label: legal.impressum.emailLabel, value: legal.impressum.emailValue },
+  { label: legal.impressum.taxLabel, value: legal.impressum.taxValue },
+  { label: legal.impressum.responsibleLabel, value: legal.impressum.responsibleValue },
+];
+---
+
+<BaseLayout locale="de" path="/impressum" title={`${legal.impressumTitle} — ${ui.brand.name}`} description={legal.impressumSubtitle}>
+  <div class="mx-auto max-w-3xl px-4 py-16 sm:px-6 md:py-24">
+    <article class="rounded-3xl border border-brand/20 bg-surface p-6 sm:p-8">
+      <p class="text-xs font-semibold uppercase tracking-[0.14em] text-muted">{legal.impressumSubtitle}</p>
+      <h1 class="mt-2 font-display text-[2rem] font-extrabold tracking-[-0.02em] text-brand md:text-4xl">{legal.impressumTitle}</h1>
+
+      <p class="mt-5 rounded-2xl border border-blush/40 bg-blush-soft px-4 py-3 text-sm font-semibold text-ink">{legal.pendingNotice}</p>
+
+      <dl class="mt-8 space-y-5">
+        {
+          fields.map((field) => (
+            <div class="border-t border-brand/15 pt-4 first:border-0 first:pt-0">
+              <dt class="text-xs font-bold uppercase tracking-[0.12em] text-muted">{field.label}</dt>
+              <dd class="mt-1 text-base text-ink">{field.value}</dd>
+            </div>
+          ))
+        }
+      </dl>
+    </article>
+  </div>
+</BaseLayout>

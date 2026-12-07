@@ -32,7 +32,7 @@ const isNameSegment = (part: string): boolean => /^(Solana|Sol)$/.test(part);
     >
       {
         reviews.map((review) => (
-          <li class="min-w-[285px] snap-start rounded-3xl border border-brand/20 bg-surface p-6 md:min-w-0">
+          <li class="flex min-w-[285px] flex-col snap-start rounded-3xl border border-brand/20 bg-surface p-6 md:min-w-0">
             <div class="flex items-center gap-2">
               <span class="text-base tracking-[0.15em] text-brand" aria-hidden="true">
                 {'★★★★★'}
@@ -55,7 +55,7 @@ const isNameSegment = (part: string): boolean => /^(Solana|Sol)$/.test(part);
               }
             </p>
 
-            <footer class="mt-5 border-t border-brand/15 pt-4">
+            <footer class="mt-auto border-t border-brand/15 pt-4">
               <p class="text-sm font-bold text-brand">{review.data.clientName}</p>
               <p class="mt-0.5 text-xs text-muted">
                 {review.data.neighborhood}{' · '}{review.data.studioName}{' · '}{review.data.serviceLabel}
