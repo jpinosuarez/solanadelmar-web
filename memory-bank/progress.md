@@ -19,5 +19,6 @@
   - [x] `/impressum` (§ 5 DDG), `/datenschutz` (DSGVO Art. 13 / § 25 TDDDG), `/404` (noindex).
   - [x] Removed `SmokeTest`; disabled React integration → 0 KB JS. `astro check` 0/0/0, build 7 routes.
 - [x] Phase 3 – Block 3.1 (branch `feat/portfolio-gallery`): re-enabled `react()`; 8 SVG placeholders + 8 bilingual `portfolio` entries; i18n `portfolio`; `.card-hover`; `PortfolioGallery.tsx` (`client:visible`, filters + 3-row bento + portal lightbox) + `PortfolioSection.astro` mounted on `/` & `/de/`. `astro check` 0/0/0, build 7 routes, 8 SVGs passthrough.
-- [ ] Phase 3 – Block 3.2: `BookingRouterModal.tsx` (`client:idle`) listening to `open-booking-router` (neighborhood router + Treatwell Booking Guard + WhatsApp rescue); mount + wire `[data-open-booking]`; add `#locations` section.
+- [x] Phase 3 – Block 3.2 (branch `feat/booking-router-locations`): i18n `locations` + `bookingModal` (neighborhood-first CRO CTAs); `LocationsSection.astro` (`#locations`, data-driven cards, EasyWeek direct vs Unframed Treatwell guard, Maps links, 0 KB bundled JS); `BookingRouterModal.tsx` (`client:idle`, portal + focus trap + Escape + focus restore + scroll lock, selector + 3-step Treatwell guard + WhatsApp rescue); `PortfolioSection` bottom wave → `text-canvas`; mounted on `/` & `/de/`. `astro check` 0/0/0, build 7 routes.
+- [ ] Phase 3 – Block 3.3 / 3.4: swap SVG placeholders + `SM` avatar for real photos (`data-photo-slot` hooks) after KUG consents; visual QA at 375px + Lighthouse.
 - [ ] Phase 4: real photography, QA, go-live (legal details, domain, CSP).

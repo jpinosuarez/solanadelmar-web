@@ -1,18 +1,25 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { getUI } from '../i18n/ui';
 import Hero from '../components/sections/Hero.astro';
 import Marquee from '../components/sections/Marquee.astro';
 import PortfolioSection from '../components/sections/PortfolioSection.astro';
+import LocationsSection from '../components/sections/LocationsSection.astro';
 import AboutSolana from '../components/sections/AboutSolana.astro';
 import Testimonials from '../components/sections/Testimonials.astro';
 import FaqSection from '../components/sections/FaqSection.astro';
+import BookingRouterModal from '../components/islands/BookingRouterModal';
+
+const ui = getUI('en');
 ---
 
 <BaseLayout locale="en">
   <Hero locale="en" />
   <Marquee locale="en" />
   <PortfolioSection locale="en" />
+  <LocationsSection locale="en" />
   <AboutSolana locale="en" />
   <Testimonials locale="en" />
   <FaqSection locale="en" />
+  <BookingRouterModal client:idle locale="en" ui={ui.bookingModal} />
 </BaseLayout>
