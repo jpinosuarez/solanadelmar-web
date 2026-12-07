@@ -3,39 +3,135 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { getUI } from '../i18n/ui';
 
 const ui = getUI('de');
-const legal = ui.legal;
-const d = legal.datenschutz;
 
-const sections = [
-  { h: d.controllerHeading, b: d.controllerBody },
-  { h: d.hostingHeading, b: d.hostingBody },
-  { h: d.fontsHeading, b: d.fontsBody },
-  { h: d.cookiesHeading, b: d.cookiesBody },
-  { h: d.mapsHeading, b: d.mapsBody },
-  { h: d.externalHeading, b: d.externalBody },
-  { h: d.rightsHeading, b: d.rightsBody },
-];
+const linkClass =
+  'font-semibold text-brand underline decoration-brand/40 underline-offset-2 transition-colors duration-200 ease-out hover:text-brand-hover hover:decoration-brand-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand';
+const h2Class = 'font-sans text-base font-bold text-brand';
+const h3Class = 'font-sans text-sm font-bold text-brand';
+const bodyClass = 'mt-2 text-sm leading-relaxed text-ink';
+const addressClass = 'mt-2 not-italic text-sm leading-relaxed text-ink';
+const listClass = 'mt-2 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-ink';
+const sectionClass = 'mt-6 border-t border-brand/15 pt-6';
 ---
 
-<BaseLayout locale="de" path="/datenschutz" title={`${legal.datenschutzTitle} — ${ui.brand.name}`} description={legal.datenschutzSubtitle}>
+<BaseLayout
+  locale="de"
+  path="/datenschutz"
+  title={`Datenschutzerklärung — ${ui.brand.name}`}
+  description="Informationen nach DSGVO Art. 13 &amp; § 25 TDDDG"
+>
   <div class="mx-auto max-w-3xl px-4 py-16 sm:px-6 md:py-24">
     <article class="rounded-3xl border border-brand/20 bg-surface p-6 sm:p-8">
-      <p class="text-xs font-semibold uppercase tracking-[0.14em] text-muted">{legal.datenschutzSubtitle}</p>
-      <h1 class="mt-2 font-display text-[2rem] font-extrabold tracking-[-0.02em] text-brand md:text-4xl">{legal.datenschutzTitle}</h1>
-      <p class="mt-2 text-xs text-muted">{legal.updated}</p>
+      <p class="text-xs font-semibold uppercase tracking-[0.14em] text-muted">Informationen nach DSGVO Art. 13 &amp; § 25 TDDDG</p>
+      <h1 class="mt-2 font-display text-[2rem] font-extrabold tracking-[-0.02em] text-brand md:text-4xl">Datenschutzerklärung</h1>
+      <p class="mt-2 text-xs text-muted">Zuletzt aktualisiert: Dezember 2026</p>
 
-      <p class="mt-5 rounded-2xl border border-blush/40 bg-blush-soft px-4 py-3 text-sm font-semibold text-ink">{legal.pendingNotice}</p>
+      <section class="mt-8">
+        <h2 class={h2Class}>1. Datenschutz auf einen Blick und Verantwortliche Stelle</h2>
+        <p class={bodyClass}>Der Schutz Ihrer personenbezogenen Daten ist mir ein wichtiges Anliegen. Nachfolgend informiere ich Sie gemäß Art. 13 der Datenschutz-Grundverordnung (DSGVO) sowie § 25 des Telekommunikation-Digitale-Dienste-Datenschutz-Gesetzes (TDDDG) darüber, welche personenbezogenen Daten beim Besuch dieser Website verarbeitet werden.</p>
+        <p class="mt-4 text-sm font-semibold text-ink">Verantwortliche Stelle im Sinne der DSGVO:</p>
+        <address class={addressClass}>
+          Solana del Mar Castillo Sosa<br />
+          Solana del Mar – Nail Artist (Einzelunternehmen)<br />
+          Albrechtstr. 106<br />
+          12167 Berlin<br />
+          Deutschland<br />
+          Telefon: <a href="tel:+4915225391849" class={linkClass}>+49 152 25391849</a><br />
+          E-Mail: <a href="mailto:solana.castillososa@gmail.com" class={linkClass}>solana.castillososa@gmail.com</a>
+        </address>
+        <p class={bodyClass}>Verantwortliche Stelle ist die natürliche oder juristische Person, die allein oder gemeinsam mit anderen über die Zwecke und Mittel der Verarbeitung von personenbezogenen Daten entscheidet.</p>
+      </section>
 
-      <div class="mt-8 space-y-6">
-        {
-          sections.map((section) => (
-            <div>
-              <h2 class="font-sans text-base font-bold text-brand">{section.h}</h2>
-              <p class="mt-1.5 text-sm leading-relaxed text-muted">{section.b}</p>
-            </div>
-          ))
-        }
-      </div>
+      <section class={sectionClass}>
+        <h2 class={h2Class}>2. Hosting und Content Delivery Network (Cloudflare)</h2>
+        <p class={bodyClass}>Diese Website wird über die Infrastruktur von Cloudflare bereitgestellt (Cloudflare, Inc., 101 Townsend St, San Francisco, CA 94107, USA; europäische Niederlassung: Cloudflare Germany GmbH, Rosental 7, c/o Mindspace, 80331 München).</p>
+        <p class={bodyClass}>Beim Aufruf dieser Website erhebt und speichert der Hosting-Anbieter automatisch Informationen in sogenannten Server-Logfiles, die Ihr Browser automatisch übermittelt. Dies sind insbesondere:</p>
+        <ul class={listClass}>
+          <li>IP-Adresse des anfragenden Endgeräts</li>
+          <li>Datum und Uhrzeit der Serveranfrage</li>
+          <li>aufgerufene Seite bzw. abgerufene Datei</li>
+          <li>HTTP-Statuscode und übertragene Datenmenge</li>
+          <li>Referrer-URL (zuvor besuchte Seite)</li>
+          <li>Browsertyp, Browserversion und verwendetes Betriebssystem</li>
+        </ul>
+        <p class={bodyClass}>Die Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO. Mein berechtigtes Interesse liegt in der technisch fehlerfreien, sicheren und performanten Bereitstellung dieser Website sowie in der Abwehr von Missbrauch und Angriffen (z. B. DDoS-Schutz). Eine Zusammenführung dieser Daten mit anderen Datenquellen findet nicht statt.</p>
+        <p class={bodyClass}>Mit Cloudflare besteht ein Vertrag über Auftragsverarbeitung (Data Processing Addendum – DPA). Die Datenübertragung in die USA stützt sich auf die Zertifizierung von Cloudflare im Rahmen des EU-US Data Privacy Framework (DPF) sowie auf die Standardvertragsklauseln der Europäischen Kommission. Weitere Informationen finden Sie in der Datenschutzerklärung von Cloudflare unter <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer" class={linkClass}>https://www.cloudflare.com/privacypolicy/</a>. Cloudflare Web Analytics ist für diese Website deaktiviert.</p>
+      </section>
+
+      <section class={sectionClass}>
+        <h2 class={h2Class}>3. Keine Cookies, kein Tracking, lokale Schriftarten und Verschlüsselung (§ 25 TDDDG)</h2>
+        <h3 class={h3Class}>Keine nicht notwendigen Cookies und kein Tracking:</h3>
+        <p class={bodyClass}>Diese Website verwendet keine nicht notwendigen Cookies, keine Webanalyse-Dienste (wie Google Analytics oder Cloudflare Web Analytics) und keine Marketing- oder Tracking-Pixel (wie Meta Pixel). Ein Cookie-Einwilligungsbanner ist daher gemäß § 25 TDDDG nicht erforderlich.</p>
+        <h3 class={h3Class}>Sprachauswahl (sessionStorage):</h3>
+        <p class={bodyClass}>Beim ersten Aufruf der Startseite prüft die Website lokal in Ihrem Browser die bevorzugte Browsersprache, um deutschsprachige Besucherinnen und Besucher direkt zur deutschen Version (/de/) weiterzuleiten. Wenn Sie die Sprache manuell umschalten (EN | DE), speichert Ihr Browser einen rein technisch notwendigen Eintrag im lokalen Sitzungsspeicher (sessionStorage, Schlüssel „lang-manual“), damit Ihre gewählte Sprache während der aktuellen Sitzung erhalten bleibt. Es werden dabei keine personenbezogenen Daten an Server übertragen und keine Nutzungsprofile erstellt. Der Eintrag wird beim Schließen des Browser-Tabs automatisch gelöscht. Rechtsgrundlage ist § 25 Abs. 2 Nr. 2 TDDDG (unbedingt erforderlich für den von Ihnen ausdrücklich gewünschten Dienst).</p>
+        <h3 class={h3Class}>Lokal eingebundene Schriftarten (Self-Hosted Fonts):</h3>
+        <p class={bodyClass}>Alle auf dieser Website verwendeten Schriftarten (Bricolage Grotesque und Manrope) sind lokal auf dem eigenen Server dieser Website gespeichert. Beim Aufruf der Seiten wird keine Verbindung zu Servern von Google Fonts oder anderen externen Schriftarten-Anbietern hergestellt.</p>
+        <h3 class={h3Class}>SSL- bzw. TLS-Verschlüsselung:</h3>
+        <p class={bodyClass}>Diese Seite nutzt aus Sicherheitsgründen und zum Schutz der Übertragung vertraulicher Inhalte eine SSL- bzw. TLS-Verschlüsselung (erkennbar an „https://“ und dem Schloss-Symbol in der Adresszeile Ihres Browsers).</p>
+      </section>
+
+      <section class={sectionClass}>
+        <h2 class={h2Class}>4. Kontaktaufnahme per E-Mail, Telefon und WhatsApp Business</h2>
+        <h3 class={h3Class}>Anfragen per E-Mail oder Telefon:</h3>
+        <p class={bodyClass}>Wenn Sie mich per E-Mail oder Telefon kontaktieren, werden Ihre Angaben (z. B. Name, Kontaktdaten und Inhalt Ihrer Anfrage) zum Zweck der Bearbeitung Ihrer Anfrage und für eventuelle Anschlussfragen gespeichert und verarbeitet. Die Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO, sofern Ihre Anfrage mit der Erfüllung eines Vertrags zusammenhängt oder zur Durchführung vorvertraglicher Maßnahmen erforderlich ist, sowie im Übrigen auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der effektiven Bearbeitung von Anfragen). Die Daten werden gelöscht, sobald der Zweck ihrer Speicherung entfällt und keine gesetzlichen Aufbewahrungspflichten (z. B. nach HGB oder AO) entgegenstehen.</p>
+        <h3 class={h3Class}>Kommunikation über WhatsApp Business:</h3>
+        <p class={bodyClass}>Auf dieser Website biete ich Ihnen die Möglichkeit, mich freiwillig über einen externen Link per WhatsApp Business zu kontaktieren (Anbieter im Europäischen Wirtschaftsraum: WhatsApp Ireland Limited, Merrion Road, Dublin 4, D04 X2K5, Irland; Mutterkonzern: Meta Platforms, Inc., USA). Erst wenn Sie aktiv auf den WhatsApp-Link klicken und mir eine Nachricht senden, werden Daten an WhatsApp übermittelt.</p>
+        <p class={bodyClass}>Die Kommunikation erfolgt Ende-zu-Ende-verschlüsselt; WhatsApp verarbeitet jedoch technische Metadaten (z. B. Absender, Empfänger, Zeitpunkt der Nachricht sowie Geräteinformationen). Die Datenübertragung in die USA erfolgt auf Grundlage des EU-US Data Privacy Framework (DPF) sowie Standardvertragsklauseln. Rechtsgrundlage für die Nutzung zur Termin- und Designabstimmung ist Art. 6 Abs. 1 lit. b DSGVO (vorvertragliche Maßnahmen bzw. Vertragserfüllung) sowie mein berechtigtes Interesse an einer schnellen Kundenkommunikation gemäß Art. 6 Abs. 1 lit. f DSGVO; soweit eine Einwilligung abgefragt wird, erfolgt die Verarbeitung auf Grundlage von Art. 6 Abs. 1 lit. a DSGVO. Die automatische Adressbuch-Synchronisation ist auf dem geschäftlich genutzten Endgerät deaktiviert. Weitere Informationen zum Datenschutz bei WhatsApp finden Sie unter <a href="https://www.whatsapp.com/legal/privacy-policy-eea" target="_blank" rel="noopener noreferrer" class={linkClass}>https://www.whatsapp.com/legal/privacy-policy-eea</a>. Alternativ können Sie mich jederzeit direkt per E-Mail erreichen.</p>
+      </section>
+
+      <section class={sectionClass}>
+        <h2 class={h2Class}>5. Externe Terminbuchungsplattformen (EasyWeek und Treatwell)</h2>
+        <p class={bodyClass}>Ich arbeite selbstständig als Nail Artist in zwei Partnerstudios in Berlin (Bravas Nails in Charlottenburg sowie Unframed in Prenzlauer Berg). Auf dieser Website finden keine direkten Terminbuchungen, keine Dateneingaben in Buchungsformulare und keine Zahlungsabwicklungen statt.</p>
+        <p class={bodyClass}>Die auf dieser Website angebotenen Buchungs-Buttons sind reine externe Links zu den Buchungssystemen der jeweiligen Partnerstudios:</p>
+        <ul class={listClass}>
+          <li>Charlottenburg (Bravas Nails) – EasyWeek: Externe Weiterleitung an das Buchungssystem von EasyWeek (EasyWeek GmbH, Berliner Allee 26, 40212 Düsseldorf, Deutschland). Datenschutzhinweise von EasyWeek: <a href="https://easyweek.de/privacy/" target="_blank" rel="noopener noreferrer" class={linkClass}>https://easyweek.de/privacy/</a>.</li>
+          <li>Prenzlauer Berg (Unframed) – Treatwell: Externe Weiterleitung an die Buchungsplattform von Treatwell (Treatwell DACH GmbH, Greifswalder Straße 212, 10405 Berlin, Deutschland / Treatwell Limited). Datenschutzhinweise von Treatwell: <a href="https://www.treatwell.de/info/datenschutz/" target="_blank" rel="noopener noreferrer" class={linkClass}>https://www.treatwell.de/info/datenschutz/</a>.</li>
+        </ul>
+        <p class={bodyClass}>Erst wenn Sie aktiv auf einen der Buchungslinks klicken, verlassen Sie diese Website und werden an den jeweiligen externen Anbieter weitergeleitet. Für die dortige Datenverarbeitung sind ausschließlich der jeweilige Plattformbetreiber bzw. das jeweilige Partnerstudio datenschutzrechtlich verantwortlich.</p>
+      </section>
+
+      <section class={sectionClass}>
+        <h2 class={h2Class}>6. Externe Links zu Karten- und Social-Media-Diensten (Google Maps, Instagram)</h2>
+        <p class={bodyClass}>Diese Website bindet keine externen Karten-Iframes (kein eingebettetes Google Maps) und keine Social-Media-Plugins ein, die bereits beim Laden der Seite Daten an Drittanbieter übertragen. Alle Verweise auf Standortkarten und soziale Netzwerke sind ausschließlich als einfache externe Links gestaltet. Erst durch Ihren aktiven Klick auf den jeweiligen Link wird eine Verbindung zu dem externen Anbieter aufgebaut:</p>
+        <ul class={listClass}>
+          <li>Google Maps: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class={linkClass}>https://policies.google.com/privacy</a>).</li>
+          <li>Instagram: Meta Platforms Ireland Limited, Merrion Road, Dublin 4, D04 X2K5, Irland (<a href="https://privacycenter.instagram.com/policy" target="_blank" rel="noopener noreferrer" class={linkClass}>https://privacycenter.instagram.com/policy</a>).</li>
+        </ul>
+        <p class={bodyClass}>Für die Datenverarbeitung auf diesen externen Plattformen gelten die Datenschutzbestimmungen der jeweiligen Anbieter.</p>
+      </section>
+
+      <section class={sectionClass}>
+        <h2 class={h2Class}>7. Ihre Rechte als betroffene Person</h2>
+        <p class={bodyClass}>Sie haben im Rahmen der geltenden gesetzlichen Bestimmungen jederzeit folgende Rechte hinsichtlich der Sie betreffenden personenbezogenen Daten:</p>
+        <ul class={listClass}>
+          <li>Recht auf Auskunft (Art. 15 DSGVO): Sie können Auskunft über Ihre von mir verarbeiteten personenbezogenen Daten verlangen.</li>
+          <li>Recht auf Berichtigung (Art. 16 DSGVO): Sie können unverzüglich die Berichtigung unrichtiger oder Vervollständigung Ihrer gespeicherten Daten verlangen.</li>
+          <li>Recht auf Löschung (Art. 17 DSGVO): Sie können die Löschung Ihrer gespeicherten personenbezogenen Daten verlangen, soweit keine gesetzlichen Aufbewahrungspflichten oder überwiegenden Gründe entgegenstehen.</li>
+          <li>Recht auf Einschränkung der Verarbeitung (Art. 18 DSGVO): Sie können unter den gesetzlichen Voraussetzungen die Einschränkung der Verarbeitung Ihrer Daten verlangen.</li>
+          <li>Recht auf Datenübertragbarkeit (Art. 20 DSGVO): Sie haben das Recht, Daten, die auf Grundlage Ihrer Einwilligung oder eines Vertrags automatisiert verarbeitet werden, in einem gängigen, maschinenlesbaren Format zu erhalten.</li>
+          <li>Recht auf Widerruf einer Einwilligung (Art. 7 Abs. 3 DSGVO): Eine einmal erteilte Einwilligung können Sie jederzeit mit Wirkung für die Zukunft widerrufen. Die Rechtmäßigkeit der bis zum Widerruf erfolgten Verarbeitung bleibt davon unberührt.</li>
+        </ul>
+        <h3 class={h3Class}>Widerspruchsrecht nach Art. 21 DSGVO:</h3>
+        <p class={bodyClass}>Sofern Ihre personenbezogenen Daten auf Grundlage berechtigter Interessen gemäß Art. 6 Abs. 1 lit. f DSGVO verarbeitet werden, haben Sie das Recht, aus Gründen, die sich aus Ihrer besonderen Situation ergeben, jederzeit Widerspruch gegen die Verarbeitung einzulegen. Zur Ausübung Ihrer Rechte genügt eine formlose Mitteilung per E-Mail an <a href="mailto:solana.castillososa@gmail.com" class={linkClass}>solana.castillososa@gmail.com</a>.</p>
+      </section>
+
+      <section class={sectionClass}>
+        <h2 class={h2Class}>8. Beschwerderecht bei der zuständigen Aufsichtsbehörde (Art. 77 DSGVO)</h2>
+        <p class={bodyClass}>Im Falle datenschutzrechtlicher Verstöße steht Ihnen ein Beschwerderecht bei einer Datenschutz-Aufsichtsbehörde zu. Die für meinen Standort zuständige Aufsichtsbehörde ist:</p>
+        <address class={addressClass}>
+          Berliner Beauftragte für Datenschutz und Informationsfreiheit<br />
+          Alt-Moabit 59–61<br />
+          10555 Berlin<br />
+          Telefon: +49 30 13889-0<br />
+          E-Mail: <a href="mailto:mailbox@datenschutz-berlin.de" class={linkClass}>mailbox@datenschutz-berlin.de</a><br />
+          Website: <a href="https://www.datenschutz-berlin.de" target="_blank" rel="noopener noreferrer" class={linkClass}>https://www.datenschutz-berlin.de</a>
+        </address>
+      </section>
+
+      <section class={sectionClass}>
+        <h2 class={h2Class}>9. Aktualität und Änderung dieser Datenschutzerklärung</h2>
+        <p class={bodyClass}>Diese Datenschutzerklärung ist aktuell gültig und hat den Stand Dezember 2026. Durch die Weiterentwicklung dieser Website oder aufgrund geänderter gesetzlicher bzw. behördlicher Vorgaben kann es erforderlich werden, diese Datenschutzerklärung anzupassen.</p>
+      </section>
     </article>
   </div>
 </BaseLayout>

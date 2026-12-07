@@ -166,10 +166,8 @@
     "impressum": "Impressum",
     "datenschutz": "Datenschutz",
     "instagram": "Instagram",
-    "tiktok": "TikTok",
     "whatsapp": "WhatsApp",
-    "instagramUrl": "https://www.instagram.com/",
-    "tiktokUrl": "https://www.tiktok.com/",
+    "instagramUrl": "https://www.instagram.com/solana.delmar/",
     "copyright": "© {year} Solana del Mar — Alle Rechte vorbehalten."
   },
   "linksHub": {
@@ -195,42 +193,6 @@
     "waSub": "Schick ein Referenzfoto & erhalte den passenden Service",
     "waCta": "Solana per WhatsApp fragen",
     "externalNotice": "Öffnet einen externen Buchungs- oder Messaging-Dienst."
-  },
-  "legal": {
-    "updated": "Zuletzt aktualisiert: Januar 2026",
-    "impressumTitle": "Impressum",
-    "impressumSubtitle": "Anbieterkennzeichnung nach § 5 DDG",
-    "datenschutzTitle": "Datenschutzerklärung",
-    "datenschutzSubtitle": "Informationen nach DSGVO Art. 13 & § 25 TDDDG",
-    "pendingNotice": "[PENDING LEGAL DETAILS — vor Go-Live ersetzen]",
-    "impressum": {
-      "nameLabel": "Name",
-      "nameValue": "[PENDING LEGAL DETAILS — vollständiger bürgerlicher Name von Solana]",
-      "addressLabel": "Anschrift",
-      "addressValue": "[PENDING LEGAL DETAILS — ladungsfähige Postanschrift in Deutschland]",
-      "emailLabel": "E-Mail",
-      "emailValue": "[PENDING LEGAL DETAILS — direkte Kontakt-E-Mail]",
-      "taxLabel": "Steuer-ID",
-      "taxValue": "[PENDING LEGAL DETAILS — Steuernummer / USt-IdNr.]",
-      "responsibleLabel": "Verantwortlich für den Inhalt",
-      "responsibleValue": "[PENDING LEGAL DETAILS — Solana del Mar]"
-    },
-    "datenschutz": {
-      "controllerHeading": "Verantwortliche Stelle",
-      "controllerBody": "[PENDING LEGAL DETAILS — Solana del Mar, ladungsfähige Anschrift, Kontakt-E-Mail]",
-      "hostingHeading": "Hosting (Cloudflare)",
-      "hostingBody": "Diese Website wird über Cloudflare Workers Static Assets ausgeliefert. Die Verarbeitung erfolgt auf Grundlage eines Auftragsverarbeitungsvertrags (AVV) mit Cloudflare; Server-Logs werden zur sicheren Auslieferung der Seite verarbeitet.",
-      "fontsHeading": "Selbst gehostete Schriften",
-      "fontsBody": "Die Schriften (Bricolage Grotesque, Manrope) werden lokal selbst gehostet. Es werden keine Anfragen an Google Fonts oder andere externe Font-CDN gesendet.",
-      "cookiesHeading": "Keine Cookies & kein Tracking",
-      "cookiesBody": "Keine nicht notwendigen Cookies, kein Analytics, keine Pixel. Ein sessionStorage-Eintrag ('lang-manual') speichert ausschließlich deine manuelle Sprachwahl für den aktuellen Tab; er wird beim Schließen des Tabs gelöscht.",
-      "mapsHeading": "Karten",
-      "mapsBody": "Standorte verlinken extern auf Google Maps in einem neuen Tab. Es wird kein Karten-iframe eingebunden; Daten werden erst beim Klick übertragen.",
-      "externalHeading": "Externe Anbieter",
-      "externalBody": "Beim Klick auf EasyWeek, Treatwell, WhatsApp, Instagram oder TikTok öffnen sich Dienste Dritter unter deren eigenen Datenschutzbestimmungen. Daten werden erst bei aktivem Klick übertragen.",
-      "rightsHeading": "Deine Rechte",
-      "rightsBody": "Dir stehen Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung, Übertragbarkeit und Widerspruch zu. Nutze dazu die Anschrift im Impressum."
-    }
   },
   "notFound": {
     "code": "404",

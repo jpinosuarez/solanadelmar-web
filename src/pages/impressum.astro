@@ -3,35 +3,92 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { getUI } from '../i18n/ui';
 
 const ui = getUI('de');
-const legal = ui.legal;
 
-const fields = [
-  { label: legal.impressum.nameLabel, value: legal.impressum.nameValue },
-  { label: legal.impressum.addressLabel, value: legal.impressum.addressValue },
-  { label: legal.impressum.emailLabel, value: legal.impressum.emailValue },
-  { label: legal.impressum.taxLabel, value: legal.impressum.taxValue },
-  { label: legal.impressum.responsibleLabel, value: legal.impressum.responsibleValue },
-];
+const linkClass =
+  'font-semibold text-brand underline decoration-brand/40 underline-offset-2 transition-colors duration-200 ease-out hover:text-brand-hover hover:decoration-brand-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand';
+const h2Class = 'font-sans text-base font-bold text-brand';
+const bodyClass = 'mt-2 text-sm leading-relaxed text-ink';
+const addressClass = 'mt-2 not-italic text-sm leading-relaxed text-ink';
+const sectionClass = 'mt-6 border-t border-brand/15 pt-6';
 ---
 
-<BaseLayout locale="de" path="/impressum" title={`${legal.impressumTitle} — ${ui.brand.name}`} description={legal.impressumSubtitle}>
+<BaseLayout
+  locale="de"
+  path="/impressum"
+  title={`Impressum — ${ui.brand.name}`}
+  description="Angaben gemäß § 5 DDG – Anbieterkennzeichnung"
+>
   <div class="mx-auto max-w-3xl px-4 py-16 sm:px-6 md:py-24">
     <article class="rounded-3xl border border-brand/20 bg-surface p-6 sm:p-8">
-      <p class="text-xs font-semibold uppercase tracking-[0.14em] text-muted">{legal.impressumSubtitle}</p>
-      <h1 class="mt-2 font-display text-[2rem] font-extrabold tracking-[-0.02em] text-brand md:text-4xl">{legal.impressumTitle}</h1>
+      <p class="text-xs font-semibold uppercase tracking-[0.14em] text-muted">Angaben gemäß § 5 DDG</p>
+      <h1 class="mt-2 font-display text-[2rem] font-extrabold tracking-[-0.02em] text-brand md:text-4xl">Impressum</h1>
 
-      <p class="mt-5 rounded-2xl border border-blush/40 bg-blush-soft px-4 py-3 text-sm font-semibold text-ink">{legal.pendingNotice}</p>
+      <address class={addressClass}>
+        Solana del Mar Castillo Sosa<br />
+        Solana del Mar – Nail Artist (Einzelunternehmen)<br />
+        Albrechtstr. 106<br />
+        12167 Berlin<br />
+        Deutschland
+      </address>
 
-      <dl class="mt-8 space-y-5">
-        {
-          fields.map((field) => (
-            <div class="border-t border-brand/15 pt-4 first:border-0 first:pt-0">
-              <dt class="text-xs font-bold uppercase tracking-[0.12em] text-muted">{field.label}</dt>
-              <dd class="mt-1 text-base text-ink">{field.value}</dd>
-            </div>
-          ))
-        }
-      </dl>
+      <section class={sectionClass}>
+        <h2 class={h2Class}>Kontakt</h2>
+        <p class={bodyClass}>
+          Telefon: <a href="tel:+4915225391849" class={linkClass}>+49 152 25391849</a><br />
+          E-Mail: <a href="mailto:solana.castillososa@gmail.com" class={linkClass}>solana.castillososa@gmail.com</a>
+        </p>
+      </section>
+
+      <section class={sectionClass}>
+        <h2 class={h2Class}>Umsatzsteuer-ID</h2>
+        <p class={bodyClass}>Umsatzsteuer-Identifikationsnummer gemäß § 27a Umsatzsteuergesetz (UStG):</p>
+        <p class="mt-1 text-sm font-semibold text-ink">DE462018767</p>
+      </section>
+
+      <section class={sectionClass}>
+        <h2 class={h2Class}>Berufsbezeichnung und Tätigkeitsbereich</h2>
+        <p class={bodyClass}>Selbstständige Nail Artist / Nageldesignerin (Einzelunternehmerin), tätig in Partnerstudios in Berlin (Charlottenburg und Prenzlauer Berg).</p>
+      </section>
+
+      <section class={sectionClass}>
+        <h2 class={h2Class}>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
+        <address class={addressClass}>
+          Solana del Mar Castillo Sosa<br />
+          Albrechtstr. 106<br />
+          12167 Berlin
+        </address>
+      </section>
+
+      <section class={sectionClass}>
+        <h2 class={h2Class}>Verbraucherstreitbeilegung / Universalschlichtungsstelle (§ 36 VSBG)</h2>
+        <p class={bodyClass}>Ich bin weder verpflichtet noch bereit, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+      </section>
+
+      <section class={sectionClass}>
+        <h2 class={h2Class}>Haftung für Inhalte</h2>
+        <p class={bodyClass}>Als Diensteanbieterin bin ich gemäß den allgemeinen Gesetzen für eigene Inhalte auf diesen Seiten verantwortlich. Eine Verpflichtung zur Überwachung übermittelter oder gespeicherter fremder Informationen oder zur Nachforschung nach Umständen, die auf eine rechtswidrige Tätigkeit hinweisen, besteht jedoch nicht. Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt.</p>
+      </section>
+
+      <section class={sectionClass}>
+        <h2 class={h2Class}>Haftung für Links</h2>
+        <p class={bodyClass}>Mein Angebot enthält Links zu externen Websites Dritter (insbesondere zu den Terminbuchungsplattformen EasyWeek und Treatwell sowie zu Google Maps, WhatsApp und Instagram), auf deren Inhalte ich keinen Einfluss habe. Deshalb kann ich für diese fremden Inhalte auch keine Gewähr übernehmen. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber der Seiten verantwortlich. Rechtswidrige Inhalte waren zum Zeitpunkt der Verlinkung nicht erkennbar. Bei Bekanntwerden von Rechtsverletzungen werde ich derartige Links umgehend entfernen.</p>
+      </section>
+
+      <section class={sectionClass}>
+        <h2 class={h2Class}>Urheberrecht</h2>
+        <p class={bodyClass}>Die durch die Seitenbetreiberin erstellten Inhalte, Fotografien und Werke auf diesen Seiten unterliegen dem deutschen Urheberrecht. Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der Grenzen des Urheberrechtes bedürfen der schriftlichen Zustimmung der jeweiligen Autorin bzw. Erstellerin. Downloads und Kopien dieser Seite sind nur für den privaten, nicht kommerziellen Gebrauch gestattet.</p>
+      </section>
+
+      <section class={sectionClass}>
+        <h2 class={h2Class}>Geltungsbereich (Social Media &amp; Messenger)</h2>
+        <p class={bodyClass}>Dieses Impressum gilt auch für folgende Online-Präsenzen:</p>
+        <ul class="mt-2 list-none space-y-1.5 text-sm leading-relaxed text-ink">
+          <li>Instagram: <a href="https://www.instagram.com/solana.delmar/" target="_blank" rel="noopener noreferrer" class={linkClass}>https://www.instagram.com/solana.delmar/</a></li>
+          <li>WhatsApp Business (+49 152 25391849)</li>
+        </ul>
+      </section>
+
+      <p class="mt-8 text-xs font-semibold uppercase tracking-[0.14em] text-muted">Stand: Dezember 2026</p>
     </article>
   </div>
 </BaseLayout>
