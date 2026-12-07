@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import { getUI, type Locale } from '../../i18n/ui';
 import SectionHeading from '../ui/SectionHeading.astro';
 import Button from '../ui/Button.astro';
+import OrganicWave from '../ui/OrganicWave.astro';
 import { buildWhatsAppUrl } from '../../lib/whatsapp';
 
 interface Props {
@@ -16,7 +17,7 @@ const faqs = (await getCollection('faqs')).sort((a, b) => a.data.order - b.data.
 const whatsappUrl = buildWhatsAppUrl({ locale });
 ---
 
-<section id="faq" class="border-t border-brand/15 bg-surface py-16 md:py-24" aria-labelledby="faq-heading">
+<section id="faq" class="relative overflow-hidden border-t border-brand/15 bg-surface py-16 md:py-24" aria-labelledby="faq-heading">
   <div class="mx-auto grid max-w-6xl gap-12 px-4 sm:px-6 lg:grid-cols-12">
     <!-- Heading + WhatsApp rescue card -->
     <div class="lg:col-span-4">
@@ -59,4 +60,5 @@ const whatsappUrl = buildWhatsAppUrl({ locale });
       </ul>
     </div>
   </div>
+  <OrganicWave variant="bottom" class="absolute inset-x-0 bottom-0 z-10 text-ink" />
 </section>

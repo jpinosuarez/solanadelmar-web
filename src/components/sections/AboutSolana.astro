@@ -1,6 +1,7 @@
 ---
 import { getUI, type Locale } from '../../i18n/ui';
 import SparkleIcon from '../ui/SparkleIcon.astro';
+import OrganicWave from '../ui/OrganicWave.astro';
 
 interface Props {
   locale?: Locale;
@@ -23,7 +24,7 @@ const ui = getUI(locale);
     class="pointer-events-none absolute -bottom-24 -right-24 h-80 w-80 text-blush opacity-12"
   >
     <path
-      d="M44,14 C86,-6 150,10 172,48 C196,88 184,140 148,168 C108,198 52,190 24,154 C-2,120 6,64 24,36 C30,26 28,23 44,14 Z"
+      d="M52,16 C92,2 128,14 150,44 C176,86 168,138 132,164 C100,188 54,182 28,150 C4,118 12,72 32,50 C44,38 36,26 52,16 Z"
       fill="currentColor"
     />
   </svg>
@@ -81,4 +82,5 @@ const ui = getUI(locale);
       </ul>
     </div>
   </div>
+  <OrganicWave variant="bottom" class="absolute inset-x-0 bottom-0 z-10 text-canvas" />
 </section>

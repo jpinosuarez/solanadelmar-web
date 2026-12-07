@@ -9,7 +9,10 @@ interface Props {
 const { locale = 'en' } = Astro.props;
 const ui = getUI(locale);
 
-const items = ui.marquee.split(' ✦ ').filter(Boolean);
+const items = ui.marquee
+  .split(' ✦ ')
+  .map((s) => s.replace(/✦/g, '').trim())
+  .filter(Boolean);
 ---
 
 <div class="w-full max-w-full overflow-x-clip [contain:paint] overflow-hidden border-y border-ink bg-brand py-3.5 text-canvas">

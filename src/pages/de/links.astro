@@ -1,7 +1,6 @@
 ---
 import LinksLayout from '../../layouts/LinksLayout.astro';
 import LogoEmblem from '../../components/ui/LogoEmblem.astro';
-import SparkleIcon from '../../components/ui/SparkleIcon.astro';
 import { getUI, type Locale } from '../../i18n/ui';
 import { getLocationById } from '../../data/locations';
 import { buildWhatsAppUrl } from '../../lib/whatsapp';
@@ -14,86 +13,81 @@ const prenzlauer = getLocationById('prenzlauer-berg');
 const portfolioHref = '/de/#portfolio';
 const whatsappUrl = buildWhatsAppUrl({ locale });
 
-const pillBase =
-  'group flex min-h-[48px] w-full items-center justify-between gap-3 rounded-full px-5 py-3 text-left transition-all duration-200 ease-out hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand motion-reduce:transition-none motion-reduce:hover:translate-y-0';
+const cardBase =
+  'group flex min-h-[56px] w-full items-center justify-between gap-3 rounded-3xl border px-5 py-3.5 text-left transition-all duration-200 ease-out hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand motion-reduce:transition-none motion-reduce:hover:translate-y-0';
+const indicator =
+  'shrink-0 whitespace-nowrap text-[0.65rem] font-bold uppercase tracking-[0.08em]';
 ---
 
 <LinksLayout locale="de">
-  <section class="relative mx-auto mt-2 max-w-[420px] overflow-hidden px-4 pb-16">
+  <section class="relative w-full overflow-hidden pb-16">
+    <!-- Full-width edge-to-edge top organic wave -->
     <svg
       aria-hidden="true"
       focusable="false"
-      viewBox="0 0 200 200"
-      class="pointer-events-none absolute -right-12 -top-20 h-56 w-56 text-blush-soft"
+      viewBox="0 0 1440 120"
+      preserveAspectRatio="none"
+      class="pointer-events-none absolute inset-x-0 top-0 block h-24 w-full text-blush-soft"
     >
-      <path
-        d="M44,14 C86,-6 150,10 172,48 C196,88 184,140 148,168 C108,198 52,190 24,154 C-2,120 6,64 24,36 C30,26 28,23 44,14 Z"
-        fill="currentColor"
-      />
+      <path d="M0,0 L1440,0 L1440,56 C1200,92 960,20 720,56 C480,92 240,20 0,56 Z" fill="currentColor" />
     </svg>
 
-    <div class="relative flex flex-col items-center text-center">
-      <LogoEmblem class="h-28 w-28" />
-      <h1 class="mt-5 font-display text-[2rem] font-extrabold leading-tight text-brand">{ui.brand.name}</h1>
-      <p class="mt-2 text-sm font-semibold uppercase tracking-[0.12em] text-muted">{ui.linksHub.tagline}</p>
-      <p class="mt-1 text-base font-medium text-brand">{ui.linksHub.subtagline}</p>
-    </div>
-
-    <div class="relative mt-8 space-y-3.5">
-      <a href={charlottenburg.bookingUrl} target="_blank" rel="noopener noreferrer" class={`${pillBase} border border-ink bg-accent`}>
-        <span>
-          <span class="block text-sm font-bold text-ink">{ui.linksHub.charlottenburgTitle}</span>
-          <span class="block text-xs text-ink/75">{ui.linksHub.charlottenburgSub}</span>
-        </span>
-        <span class="inline-flex items-center gap-1 text-xs font-bold uppercase tracking-[0.1em] text-ink">
-          {ui.linksHub.charlottenburgCta}<SparkleIcon size={14} />
-        </span>
-      </a>
-
-      <div class="rounded-3xl border border-brand/20 bg-surface p-3">
-        <a href={prenzlauer.bookingUrl} target="_blank" rel="noopener noreferrer" class={`${pillBase} border border-brand bg-brand`}>
-          <span>
-            <span class="block text-sm font-bold text-canvas">{ui.linksHub.prenzlauerTitle}</span>
-            <span class="block text-xs text-canvas/80">{ui.linksHub.prenzlauerSub}</span>
-          </span>
-          <span class="inline-flex items-center gap-1 text-xs font-bold uppercase tracking-[0.1em] text-accent">
-            {ui.linksHub.prenzlauerCta}<SparkleIcon size={14} class="text-accent" />
-          </span>
-        </a>
-        <details class="group mt-2 px-2">
-          <summary class="flex cursor-pointer list-none items-center justify-between gap-2 py-2 text-xs font-bold uppercase tracking-[0.12em] text-brand focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand [&::-webkit-details-marker]:hidden">
-            {ui.linksHub.guideTitle}
-            <span aria-hidden="true" class="grid h-6 w-6 shrink-0 place-items-center rounded-full border border-brand/20 text-sm font-bold text-brand transition-transform duration-200 ease-out group-open:rotate-45 motion-reduce:transition-none">+</span>
-          </summary>
-          <ol class="mt-1 space-y-2 pb-1 text-sm leading-relaxed text-muted">
-            <li>{ui.linksHub.guideStep1}</li>
-            <li>{ui.linksHub.guideStep2}</li>
-            <li>{ui.linksHub.guideStep3}</li>
-          </ol>
-        </details>
+    <div class="relative mx-auto mt-2 max-w-[420px] px-4">
+      <div class="flex flex-col items-center text-center">
+        <LogoEmblem class="h-28 w-28" />
+        <h1 class="mt-5 font-display text-[2rem] font-extrabold leading-tight text-brand">{ui.brand.name}</h1>
+        <p class="mt-2 text-sm font-semibold uppercase tracking-[0.12em] text-muted">{ui.linksHub.tagline}</p>
+        <p class="mt-1 text-base font-medium text-brand">{ui.linksHub.subtagline}</p>
       </div>
 
-      <a href={portfolioHref} class={`${pillBase} border border-brand bg-canvas`}>
-        <span>
-          <span class="block text-sm font-bold text-brand">{ui.linksHub.portfolioTitle}</span>
-          <span class="block text-xs text-muted">{ui.linksHub.portfolioSub}</span>
-        </span>
-        <span class="inline-flex items-center gap-1 text-xs font-bold uppercase tracking-[0.1em] text-brand">
-          {ui.linksHub.portfolioCta}<SparkleIcon size={14} class="text-accent" />
-        </span>
-      </a>
+      <div class="mt-8 space-y-3.5">
+        <a href={charlottenburg.bookingUrl} target="_blank" rel="noopener noreferrer" class={`${cardBase} border-ink bg-accent`}>
+          <span class="min-w-0">
+            <span class="block text-sm font-bold text-ink">{ui.linksHub.charlottenburgTitle}</span>
+            <span class="block text-xs text-ink/75">{ui.linksHub.charlottenburgSub}</span>
+          </span>
+          <span class={`${indicator} text-ink`}>EasyWeek ↗</span>
+        </a>
 
-      <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" class={`${pillBase} border border-brand bg-surface`}>
-        <span>
-          <span class="block text-sm font-bold text-brand">{ui.linksHub.waTitle}</span>
-          <span class="block text-xs text-muted">{ui.linksHub.waSub}</span>
-        </span>
-        <span class="inline-flex items-center gap-1 text-xs font-bold uppercase tracking-[0.1em] text-brand">
-          {ui.linksHub.waCta}<SparkleIcon size={14} class="text-accent" />
-        </span>
-      </a>
+        <div class="rounded-3xl border border-brand/20 bg-surface p-3">
+          <a href={prenzlauer.bookingUrl} target="_blank" rel="noopener noreferrer" class={`${cardBase} rounded-2xl border-brand bg-brand`}>
+            <span class="min-w-0">
+              <span class="block text-sm font-bold text-canvas">{ui.linksHub.prenzlauerTitle}</span>
+              <span class="block text-xs text-canvas/80">{ui.linksHub.prenzlauerSub}</span>
+            </span>
+            <span class={`${indicator} text-accent`}>Treatwell ✦</span>
+          </a>
+          <details class="group mt-2 px-2">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-2 py-2 text-xs font-bold uppercase tracking-[0.12em] text-brand focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand [&::-webkit-details-marker]:hidden">
+              {ui.linksHub.guideTitle}
+              <span aria-hidden="true" class="grid h-6 w-6 shrink-0 place-items-center rounded-full border border-brand/20 text-sm font-bold text-brand transition-transform duration-200 ease-out group-open:rotate-45 motion-reduce:transition-none">+</span>
+            </summary>
+            <ol class="mt-1 space-y-2 pb-1 text-sm leading-relaxed text-muted">
+              <li>{ui.linksHub.guideStep1}</li>
+              <li>{ui.linksHub.guideStep2}</li>
+              <li>{ui.linksHub.guideStep3}</li>
+            </ol>
+          </details>
+        </div>
+
+        <a href={portfolioHref} class={`${cardBase} border-brand bg-canvas`}>
+          <span class="min-w-0">
+            <span class="block text-sm font-bold text-brand">{ui.linksHub.portfolioTitle}</span>
+            <span class="block text-xs text-muted">{ui.linksHub.portfolioSub}</span>
+          </span>
+          <span class={`${indicator} text-brand`}>Portfolio →</span>
+        </a>
+
+        <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" class={`${cardBase} border-brand bg-surface`}>
+          <span class="min-w-0">
+            <span class="block text-sm font-bold text-brand">{ui.linksHub.waTitle}</span>
+            <span class="block text-xs text-muted">{ui.linksHub.waSub}</span>
+          </span>
+          <span class={`${indicator} text-brand`}>WhatsApp ↗</span>
+        </a>
+      </div>
+
+      <p class="mt-6 text-center text-xs text-muted">{ui.linksHub.externalNotice}</p>
     </div>
-
-    <p class="relative mt-6 text-center text-xs text-muted">{ui.linksHub.externalNotice}</p>
   </section>
 </LinksLayout>
