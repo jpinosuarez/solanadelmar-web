@@ -21,12 +21,27 @@
     "bookMobile": "Termin buchen"
   },
   "hero": {
-    "eyebrow": "Berlin · Charlottenburg & Prenzlauer Berg",
-    "title": "Editoriale Nagelkunst mit Nail-First-Care.",
-    "subtitle": "BIAB, Gellack/Shellac & Gel-X-Verlängerungen mit penibler Hygiene und 7 Jahren Präzision.",
-    "primaryCta": "Termin buchen",
-    "secondaryCta": "Per WhatsApp fragen"
+    "eyebrow": "NAIL ARTIST IN BERLIN · PRENZLAUER BERG & CHARLOTTENBURG",
+    "titleIntro": "Gesunde Naturnägel, veredelt mit",
+    "titleHighlight": "präziser Nail Art.",
+    "subtitle": "7 Jahre Erfahrung in kombinierter Maniküre, BIAB, Gellack / Shellac und Nagelmodellage / Gel-X Extensions — immer mit Fokus auf gesunde Naturnägel.",
+    "primaryCta": "Termin bei Solana",
+    "secondaryCta": "Portfolio ansehen",
+    "trust": [
+      "5,0 ★ Verifizierte Bewertungen",
+      "7 Jahre Erfahrung",
+      "Nail care always comes first"
+    ],
+    "collage": {
+      "portraitTag": "Porträt · 3:4",
+      "portraitLabel": "Solana del Mar",
+      "portraitSub": "Editorial Artist Porträt",
+      "macroTag": "BIAB · 4:5",
+      "macroLabel": "Milky BIAB & Nagelhaut-Detail",
+      "detailLabel": "Glazed Chrome & Gel-X"
+    }
   },
+  "marquee": "BIAB ✦ Gellack / Shellac ✦ Nagelmodellage / Gel-X ✦ Kombinierte Maniküre ✦ Prenzlauer Berg ✦ Charlottenburg ✦ Nail Care First ✦",
   "tokens": {
     "heading": "Kontrast-Token-Smoke-Test",
     "description": "OKLCH-semantische Tokens auf ihren zugelassenen WCAG-Paaren, mit selbst gehosteter Display-Schrift Bricolage Grotesque.",
