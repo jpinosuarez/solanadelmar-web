@@ -1,0 +1,53 @@
+---
+interface Props {
+  /** Rendered size in pixels. The mark never renders below 72px. */
+  size?: number;
+  /** Accessible name announced for the emblem. */
+  label?: string;
+}
+
+const { size = 96, label = 'Solana del Mar' } = Astro.props;
+---
+
+<svg
+  width={size}
+  height={size}
+  viewBox="0 0 120 120"
+  class="min-w-[72px]"
+  role="img"
+  aria-label={label}
+>
+  <path
+    d="M60,10 C84,10 110,36 110,60 C110,84 84,110 60,110 C36,110 10,84 10,60 C10,36 36,10 60,10 Z"
+    fill="currentColor"
+    class="text-brand"
+  />
+  <text
+    x="60"
+    y="57"
+    text-anchor="middle"
+    style="font-family: var(--font-display)"
+    font-size="18"
+    font-weight="800"
+    letter-spacing="0.4"
+    fill="currentColor"
+    class="text-canvas"
+  >SOLANA</text>
+  <text
+    x="60"
+    y="78"
+    text-anchor="middle"
+    style="font-family: var(--font-display)"
+    font-size="18"
+    font-weight="800"
+    letter-spacing="0.4"
+    fill="currentColor"
+    class="text-canvas"
+  >DEL MAR</text>
+  <path
+    d="M0,-10 C1,-3 3,-1 10,0 C3,1 1,3 0,10 C-1,3 -3,1 -10,0 C-3,-1 -1,-3 0,-10 Z"
+    transform="translate(95 25) scale(0.85)"
+    fill="currentColor"
+    class="text-accent"
+  />
+</svg>

@@ -10,10 +10,15 @@
     "location": "Berlin"
   },
   "nav": {
-    "home": "Start",
-    "book": "Buchen",
+    "label": "Hauptnavigation",
+    "mobileLabel": "Schnellaktionen",
+    "language": "Sprache",
+    "portfolio": "Portfolio",
+    "locations": "Standorte",
     "about": "Über mich",
-    "services": "Leistungen"
+    "faq": "FAQ",
+    "book": "Termin buchen",
+    "bookMobile": "Termin buchen"
   },
   "hero": {
     "eyebrow": "Berlin · Charlottenburg & Prenzlauer Berg",

@@ -1,0 +1,88 @@
+---
+import { Font } from 'astro:assets';
+import '../styles/global.css';
+import { getUI, type Locale } from '../i18n/ui';
+import Navbar from '../components/sections/Navbar.astro';
+
+interface Props {
+  locale: Locale;
+  title?: string;
+  description?: string;
+}
+
+const { locale, title, description } = Astro.props;
+const ui = getUI(locale);
+
+const site = Astro.site ?? new URL('https://solanadelmar.example');
+const enUrl = new URL('/', site);
+const deUrl = new URL('/de/', site);
+const canonical = locale === 'en' ? enUrl : deUrl;
+const ogLocaleAlternate = locale === 'en' ? 'de_DE' : 'en_GB';
+const pageTitle = title ?? ui.meta.title;
+const pageDescription = description ?? ui.meta.description;
+---
+
+<!DOCTYPE html>
+<html lang={locale}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={pageDescription} />
+    <title>{pageTitle}</title>
+
+    <link rel="canonical" href={canonical.href} />
+    <link rel="alternate" hreflang="en" href={enUrl.href} />
+    <link rel="alternate" hreflang="de" href={deUrl.href} />
+    <link rel="alternate" hreflang="x-default" href={enUrl.href} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={ui.brand.name} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonical.href} />
+    <meta property="og:locale" content={ui.meta.ogLocale} />
+    <meta property="og:locale:alternate" content={ogLocaleAlternate} />
+
+    <Font cssVariable="--font-bricolage-grotesque" preload />
+    <Font cssVariable="--font-manrope" preload />
+
+    {
+      locale === 'en' && (
+        <script is:inline>
+          (function () {
+            var language = (navigator.language || '').toLowerCase();
+            if (language.indexOf('de') !== 0) return;
+            var manualOverride = false;
+            try {
+              manualOverride = sessionStorage.getItem('lang-manual') !== null;
+            } catch (error) {
+              /* sessionStorage unavailable; treat as first visit. */
+            }
+            if (!manualOverride) {
+              window.location.replace('/de/');
+            }
+          })();
+        </script>
+      )
+    }
+  </head>
+  <body class="min-h-screen bg-canvas font-sans text-ink">
+    <a
+      href="#main"
+      class="sr-only focus-visible:not-sr-only focus-visible:absolute focus-visible:left-4 focus-visible:top-4 focus-visible:z-[60] focus-visible:rounded-full focus-visible:bg-brand focus-visible:px-4 focus-visible:py-2 focus-visible:text-canvas focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+    >
+      {ui.footer.skipLink}
+    </a>
+
+    <Navbar locale={locale} />
+
+    <main id="main">
+      <slot />
+    </main>
+
+    <div
+      aria-hidden="true"
+      class="h-[calc(76px+env(safe-area-inset-bottom))] w-full md:hidden"
+    ></div>
+  </body>
+</html>

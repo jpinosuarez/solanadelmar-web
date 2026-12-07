@@ -1,0 +1,119 @@
+---
+import { getUI, type Locale } from '../../i18n/ui';
+import Button from '../ui/Button.astro';
+import SparkleIcon from '../ui/SparkleIcon.astro';
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'en' } = Astro.props;
+const ui = getUI(locale);
+
+const isEn = locale === 'en';
+const homeHref = isEn ? '/' : '/de/';
+const enHref = '/';
+const deHref = '/de/';
+
+const NAV_LINKS = [
+  { href: '#portfolio', labelKey: 'portfolio' },
+  { href: '#locations', labelKey: 'locations' },
+  { href: '#about', labelKey: 'about' },
+  { href: '#faq', labelKey: 'faq' },
+] as const;
+
+const langChipBase =
+  'flex h-9 min-w-11 items-center justify-center rounded-full px-2.5 text-xs font-bold transition-colors duration-200 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand';
+const langChipActive = 'bg-brand text-canvas';
+const langChipInactive = 'text-muted hover:bg-brand/5 hover:text-brand';
+---
+
+<header class="sticky top-0 z-50 border-b border-brand/20 bg-canvas/95 backdrop-blur-sm">
+  <nav
+    aria-label={ui.nav.label}
+    class="mx-auto flex h-[60px] max-w-6xl items-center justify-between gap-4 px-4 sm:px-6 md:h-20"
+  >
+    <a
+      href={homeHref}
+      class="flex shrink-0 items-center gap-1.5 rounded-full focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand"
+      aria-label={ui.brand.name}
+    >
+      <span
+        class="font-display text-lg font-extrabold uppercase leading-none tracking-[-0.03em] text-brand sm:text-xl"
+      >SOLANA DEL MAR</span>
+      <SparkleIcon class="h-4 w-4 shrink-0 text-brand" />
+    </a>
+
+    <ul class="hidden items-center gap-6 md:flex">
+      {
+        NAV_LINKS.map((link) => (
+          <li>
+            <a
+              href={link.href}
+              class="text-sm font-semibold text-muted transition-colors duration-200 ease-out hover:text-brand focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand"
+            >
+              {ui.nav[link.labelKey]}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+
+    <div class="flex items-center gap-2.5 md:gap-3">
+      <div class="flex items-center gap-1" role="group" aria-label={ui.nav.language}>
+        <a
+          href={enHref}
+          data-lang-switch
+          aria-current={isEn ? 'page' : undefined}
+          class={`${langChipBase} ${isEn ? langChipActive : langChipInactive}`}>EN</a>
+        <a
+          href={deHref}
+          data-lang-switch
+          aria-current={!isEn ? 'page' : undefined}
+          class={`${langChipBase} ${!isEn ? langChipActive : langChipInactive}`}>DE</a>
+      </div>
+
+      <div class="hidden md:block">
+        <Button variant="accent" data-open-booking>
+          {ui.nav.book}
+          <SparkleIcon size={16} />
+        </Button>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<nav
+  aria-label={ui.nav.mobileLabel}
+  class="fixed inset-x-0 bottom-0 z-40 flex items-center gap-2.5 border-t border-brand/20 bg-canvas/95 px-4 pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] backdrop-blur-sm md:hidden"
+>
+  <Button variant="accent" class="min-h-[48px] flex-1" data-open-booking>
+    {ui.nav.bookMobile}
+    <SparkleIcon size={16} />
+  </Button>
+  <Button variant="outline" href="#portfolio" class="min-h-[48px]">
+    {ui.nav.portfolio}
+  </Button>
+</nav>
+
+<script is:inline>
+  document.addEventListener('click', function (event) {
+    var target = event.target;
+    if (!target || typeof target.closest !== 'function') return;
+
+    var bookingTrigger = target.closest('[data-open-booking]');
+    if (bookingTrigger) {
+      window.dispatchEvent(new CustomEvent('open-booking-router'));
+      return;
+    }
+
+    var langLink = target.closest('[data-lang-switch]');
+    if (langLink) {
+      try {
+        sessionStorage.setItem('lang-manual', '1');
+      } catch (error) {
+        /* sessionStorage may be unavailable (private mode); ignore. */
+      }
+    }
+  });
+</script>
