@@ -34,9 +34,8 @@ const linkClass =
   <div class="mx-auto grid max-w-6xl gap-10 px-4 sm:px-6 md:grid-cols-12">
     <!-- Brand -->
     <div class="md:col-span-4">
-      <a href={homeHref} class="inline-flex items-center gap-3 rounded-full focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent" aria-label={ui.brand.name}>
-        <LogoEmblem class="h-[72px] w-[72px] shrink-0" />
-        <span class="font-display text-lg font-extrabold uppercase leading-none tracking-[-0.02em] text-canvas">SOLANA DEL MAR</span>
+      <a href={homeHref} class="inline-flex items-center rounded-full focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent" aria-label={ui.brand.name}>
+        <LogoEmblem class="h-20 w-20 shrink-0" onDark />
       </a>
       <p class="mt-5 max-w-xs text-sm leading-relaxed text-canvas/80">{ui.footer.tagline}</p>
     </div>

@@ -40,6 +40,14 @@
    - `LinksLayout.astro`: added `og:locale:alternate` parity.
    - Verified: `astro check` 0/0/0; `npm run build` → 7 routes + `/robots.txt`; `dist/_headers`, `dist/robots.txt`, `dist/sitemap-index.xml`, `dist/sitemap-0.xml` present; JSON-LD parses (index/de = Person+WebSite+FAQPage; legal = Person+WebSite; 404 = none); all 7 routes unique localized title/description + canonical + hreflang; client JS unchanged (islands only — schema is inline).
 
+- **Brand Vector Integration + Case Study (branch `chore/brand-vectors-and-docs`): COMPLETED** — Solana real exported brand vectors wired into the Astro 7 codebase with 0 KB extra client JS and zero arbitrary hex colors in `.astro` files:
+  - Generated `src/components/ui/LogoEmblem.astro` programmatically from `src/assets/brand/logo-emblem.svg` (`viewBox="0 0 172.12 162.91"`, keeps `min-w-[72px]`, preserves exact paint order; maps `#6e1e3b` → `text-brand` and `#c9d863` → `text-accent` via `fill="currentColor"`). Used in Hero (h-24/28) + Footer (h-[72px]).
+  - Added `src/components/ui/LogoWordmark.astro` (`viewBox="0 0 405.324 38.331"`, all plum → `currentColor`, optional `decorative?: boolean` prop → `aria-hidden="true" focusable="false"`). Navbar mounts it with `decorative` + `h-6 sm:h-7 md:h-8 w-auto max-w-[175px] text-brand`; anchor keeps `aria-label={ui.brand.name}"announced once (no duplicate SR output).
+  - Rewrote `public/favicon.svg` cleanly from `logo-mark.svg` geometry (`viewBox 0 0 135.467 135.467`, plum circle + lime S) with embedded `<style>` + `@media (prefers-color-scheme: dark)` inverting to `#C9D863` disc / `#2A0B16` S. Added `rel="icon" type="image/svg+xml" href="/favicon.svg"` + `favicon-32x32.png` (32x32) + `apple-touch-icon.png` (180x180) links to `<head>` in both `BaseLayout.astro` and `LinksLayout.astro`.
+  - Created `docs/07-brand-system-case-study.md` (100% English): client inputs (moodboard + provisional JPG sketch), perceptual OKLCH color engineering + WCAG AA/AAA contrast table, 3-tier responsive vector logo system + 9 deliverables, zero-JS Astro 7 + 2 React islands anti-leakage architecture.
+  - Verified: `astro check` 0/0/0; `npm run build` → 7 routes; dist client JS unchanged (2 islands only); no hex in `.astro` components; decorative wordmark emits `aria-hidden`.
+
+
 ## Open Pending Inputs (Tracked)
 1. **Real Photography (Solana):** 16-20 macro photos + 2 portraits + § 22 KUG consents (before Phase 4 QA).
 2. **Custom Domain (in evaluation):** `PUBLIC_SITE_URL` fallback `https://solanadelmar.example`. Once registered, set `PUBLIC_SITE_URL` — this now auto-propagates to canonical/hreflang, sitemap absolute URLs, and the dynamic `robots.txt` sitemap line (no code edits needed).
