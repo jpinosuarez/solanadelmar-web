@@ -20,7 +20,7 @@ function splitNameSegments(text: string): string[] {
 const isNameSegment = (part: string): boolean => /^(Solana|Sol)$/.test(part);
 ---
 
-<section id="reviews" class="bg-canvas py-16 md:py-24" aria-labelledby="reviews-heading">
+<section id="reviews" class="overflow-hidden bg-canvas py-16 md:py-24" aria-labelledby="reviews-heading">
   <div class="mx-auto max-w-6xl px-4 sm:px-6">
     <div class="flex flex-wrap items-end justify-between gap-4">
       <SectionHeading eyebrow={ui.reviews.eyebrow} title={ui.reviews.title} id="reviews-heading" />
@@ -28,7 +28,7 @@ const isNameSegment = (part: string): boolean => /^(Solana|Sol)$/.test(part);
     </div>
 
     <ul
-      class="mt-8 flex snap-x snap-mandatory gap-4 overflow-x-auto pb-2 md:grid md:grid-cols-3 md:gap-5 md:overflow-visible"
+      class="mt-8 flex w-full min-w-0 max-w-full snap-x snap-mandatory gap-4 overflow-x-auto pb-2 md:grid md:grid-cols-3 md:gap-5 md:overflow-visible"
     >
       {
         reviews.map((review) => (
