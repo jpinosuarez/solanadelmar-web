@@ -1,0 +1,40 @@
+---
+import { getUI, type Locale } from '../../i18n/ui';
+import SparkleIcon from '../ui/SparkleIcon.astro';
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'en' } = Astro.props;
+const ui = getUI(locale);
+
+const items = ui.marquee.split(' ✦ ').filter(Boolean);
+---
+
+<div class="overflow-hidden border-y border-ink bg-brand py-3.5 text-canvas">
+  <div
+    class="flex w-max animate-marquee hover:[animation-play-state:paused] focus-within:[animation-play-state:paused] motion-reduce:w-full motion-reduce:animate-none"
+  >
+    <ul class="flex items-center motion-reduce:flex-wrap motion-reduce:justify-center">
+      {
+        items.map((item) => (
+          <li class="flex items-center gap-8 px-4 text-sm font-semibold">
+            <span>{item}</span>
+            <SparkleIcon size={12} class="text-accent" />
+          </li>
+        ))
+      }
+    </ul>
+    <ul class="flex items-center motion-reduce:hidden" aria-hidden="true">
+      {
+        items.map((item) => (
+          <li class="flex items-center gap-8 px-4 text-sm font-semibold">
+            <span>{item}</span>
+            <SparkleIcon size={12} class="text-accent" />
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</div>

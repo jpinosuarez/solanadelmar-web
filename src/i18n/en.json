@@ -21,12 +21,27 @@
     "bookMobile": "Book Appointment"
   },
   "hero": {
-    "eyebrow": "Berlin · Charlottenburg & Prenzlauer Berg",
-    "title": "Editorial nail artistry, nail-first care.",
-    "subtitle": "BIAB, Gellack/Shellac & Gel-X extensions crafted with meticulous hygiene and 7 years of precision.",
+    "eyebrow": "NAIL ARTIST IN BERLIN · PRENZLAUER BERG & CHARLOTTENBURG",
+    "titleIntro": "Healthy natural nails, elevated through",
+    "titleHighlight": "quiet artistry.",
+    "subtitle": "7 years of experience in Russian manicure, BIAB, Gellack / Shellac and Gel-X extensions — tailored to your natural nail health.",
     "primaryCta": "Book with Solana",
-    "secondaryCta": "Ask on WhatsApp"
+    "secondaryCta": "Explore Portfolio",
+    "trust": [
+      "5.0 ★ Verified Reviews",
+      "7 Years Experience",
+      "Nail care always comes first"
+    ],
+    "collage": {
+      "portraitTag": "Portrait · 3:4",
+      "portraitLabel": "Solana del Mar",
+      "portraitSub": "Editorial Artist Portrait",
+      "macroTag": "BIAB · 4:5",
+      "macroLabel": "Milky BIAB & Cuticle Detail",
+      "detailLabel": "Glazed Chrome & Gel-X"
+    }
   },
+  "marquee": "BIAB ✦ Gellack / Shellac ✦ Gel-X Extensions ✦ Combined Manicure ✦ Prenzlauer Berg ✦ Charlottenburg ✦ Nail Care First ✦",
   "tokens": {
     "heading": "Contrast token smoke test",
     "description": "OKLCH semantic tokens rendered on their approved WCAG pairs, with self-hosted Bricolage Grotesque display type.",

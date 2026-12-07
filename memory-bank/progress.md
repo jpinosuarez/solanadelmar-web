@@ -10,15 +10,16 @@
 - [x] AI governance & GitHub version control protocol defined.
 
 ## In Progress / Next Up
-- [x] Phase 1 - Block 1.1: Git repo (`chore/astro-setup`), Astro 7, TS strict, Tailwind v4, React integrated, i18n EN/DE configured.
+- [x] Phase 1 - Block 1.1: Git repo, Astro 7, TS strict, Tailwind v4, React integrated, i18n EN/DE configured.
 - [x] Phase 1 - Block 1.2 (fonts + tokens): Astro Fonts API self-hosting + `global.css` OKLCH tokens verified building. [ ] CSP still pending.
 - [x] Phase 1 - Block 1.3: `.clinerules/` and `memory-bank/` added.
 - [ ] Phase 1 - Block 1.4: `locations.ts`, `whatsapp.ts`, Zod schemas, testimonials/FAQs JSON present; [ ] Cloudflare Pages connection pending.
 - [x] i18n scaffold: typed `en.json`/`de.json`/`ui.ts` + zero-JS smoke routes `/` and `/de/`.
-- [x] Phase 2 - Block 2.1 (branch `feat/base-layout-navbar`):
-  - [x] `BaseLayout.astro` (semantic shell, Font preloads, canonical + hreflang, OG tags, skip link, gated cookie-free DE redirect).
-  - [x] UI atoms: `Button`, `BadgeStarburst`, `SectionHeading`, `SparkleIcon`, `LogoEmblem`.
-  - [x] `Navbar.astro` (typographic wordmark, desktop anchors, `EN|DE` switcher setting `lang-manual`, `open-booking-router` CTA) + mobile thumb-zone bottom bar (two 48px CTAs).
-  - [x] `SmokeTest` wrapped in `BaseLayout`; `global.css` scroll-padding + reduced-motion smooth scroll. `astro check` 0/0/0, build OK.
-- [ ] Phase 2 - Block 2.2: Hero (dual-image collage + emblem) and marquee static sections.
-- [ ] Phase 3: Build `PortfolioGallery.tsx` and `BookingRouterModal.tsx` React islands.
+- [x] Phase 2 - Block 2.1 (merged, PR #2): `BaseLayout`, UI atoms (`Button`, `BadgeStarburst`, `SectionHeading`, `SparkleIcon`, `LogoEmblem`), `Navbar` (desktop anchors + `EN|DE` switcher + `open-booking-router` CTA) and mobile thumb-zone bottom bar. 0 KB bundled JS.
+- [x] Phase 2 - Block 2.2 (branch `feat/hero-marquee`):
+  - [x] Bilingual `hero` copy (eyebrow, titleIntro + titleHighlight, subtitle, CTAs, trust[3], localized `collage` object) + `marquee` string in `en.json`/`de.json`; DE primary CTA `Termin bei Solana`.
+  - [x] `Hero.astro`: editorial 12-col layout, display H1 + blush-soft highlight, trust strip, double collage with `data-photo-slot` placeholders + blob + `LogoEmblem`; mobile-safe wrapper (no 375px overflow).
+  - [x] `Marquee.astro`: infinite `animate-marquee` band (paused on hover/focus, reduced-motion fallback, duplicate track `aria-hidden`); keyframes in `global.css`.
+  - [x] `LogoEmblem.astro` merges incoming `class`; pages render Hero + Marquee above SmokeTest. `astro check` 0/0/0, build OK.
+- [ ] Phase 2 - Block 2.3: static Services / Locations / About / Testimonials / FAQ + Footer (replace SmokeTest).
+- [ ] Phase 3: React islands `PortfolioGallery.tsx` (`client:visible`) and `BookingRouterModal.tsx` (`client:idle`).

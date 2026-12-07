@@ -4,16 +4,18 @@ interface Props {
   size?: number;
   /** Accessible name announced for the emblem. */
   label?: string;
+  /** Extra classes (e.g. positioning, `w-28 h-28`) merged onto the SVG root. */
+  class?: string;
 }
 
-const { size = 96, label = 'Solana del Mar' } = Astro.props;
+const { size = 96, label = 'Solana del Mar', class: className = '' } = Astro.props;
 ---
 
 <svg
   width={size}
   height={size}
   viewBox="0 0 120 120"
-  class="min-w-[72px]"
+  class={`min-w-[72px] ${className}`}
   role="img"
   aria-label={label}
 >
