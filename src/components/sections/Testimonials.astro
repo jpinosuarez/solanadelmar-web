@@ -1,0 +1,69 @@
+---
+import { getCollection } from 'astro:content';
+import { getUI, type Locale } from '../../i18n/ui';
+import SectionHeading from '../ui/SectionHeading.astro';
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'en' } = Astro.props;
+const ui = getUI(locale);
+
+const reviews = (await getCollection('testimonials')).sort((a, b) => a.data.order - b.data.order);
+
+/** Splits a quote into plain-text and name segments ("Solana" / "Sol") without innerHTML. */
+function splitNameSegments(text: string): string[] {
+  return text.split(/(\bSolana\b|\bSol\b)/g);
+}
+
+const isNameSegment = (part: string): boolean => /^(Solana|Sol)$/.test(part);
+---
+
+<section id="reviews" class="bg-canvas py-16 md:py-24" aria-labelledby="reviews-heading">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <div class="flex flex-wrap items-end justify-between gap-4">
+      <SectionHeading eyebrow={ui.reviews.eyebrow} title={ui.reviews.title} id="reviews-heading" />
+      <p class="text-sm font-semibold text-muted md:hidden">{ui.reviews.swipeHint}</p>
+    </div>
+
+    <ul
+      class="mt-8 flex snap-x snap-mandatory gap-4 overflow-x-auto pb-2 md:grid md:grid-cols-3 md:gap-5 md:overflow-visible"
+    >
+      {
+        reviews.map((review) => (
+          <li class="min-w-[285px] snap-start rounded-3xl border border-brand/20 bg-surface p-6 md:min-w-0">
+            <div class="flex items-center gap-2">
+              <span class="text-base tracking-[0.15em] text-brand" aria-hidden="true">
+                {'★★★★★'}
+              </span>
+              <span class="sr-only">Rated {review.data.rating} out of 5</span>
+              <span class="text-xs font-semibold uppercase tracking-[0.12em] text-muted">
+                {review.data.source}
+              </span>
+            </div>
+
+            <p class="mt-4 text-sm leading-relaxed text-ink md:text-base">
+              {
+                splitNameSegments(review.data.quote[locale]).map((part) =>
+                  isNameSegment(part) ? (
+                    <mark class="rounded bg-blush-soft px-1.5 py-0.5 font-semibold text-ink">{part}</mark>
+                  ) : (
+                    part
+                  )
+                )
+              }
+            </p>
+
+            <footer class="mt-5 border-t border-brand/15 pt-4">
+              <p class="text-sm font-bold text-brand">{review.data.clientName}</p>
+              <p class="mt-0.5 text-xs text-muted">
+                {review.data.neighborhood}{' · '}{review.data.studioName}{' · '}{review.data.serviceLabel}
+              </p>
+            </footer>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>
