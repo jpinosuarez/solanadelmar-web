@@ -82,6 +82,33 @@
     "muted": "Muted Plum",
     "onDark": "Auf dunklem Plum / Ink"
   },
+  "portfolio": {
+    "eyebrow": "PORTFOLIO · LOOKS & SERVICES",
+    "title": "Sets, die für sich sprechen",
+    "subtitle": "Entdecke eine Auswahl an BIAB-, Gellack- und Gel-X-Looks — jeder zeigt dir genau, welchen Service du in welchem Studio buchen solltest.",
+    "filtersLabel": "Portfolio nach Service filtern",
+    "filters": {
+      "all": "Alle",
+      "biab": "BIAB",
+      "gellack": "Gellack / Shellac",
+      "gelX": "Nagelmodellage / Gel-X"
+    },
+    "badges": {
+      "biab": "BIAB",
+      "gellack": "Gellack",
+      "gelX": "Gel-X"
+    },
+    "lightbox": {
+      "whatToBook": "Welchen Service du dafür buchen solltest",
+      "charlottenburg": "Charlottenburg (Bravas Nails)",
+      "prenzlauerBerg": "Prenzlauer Berg (Unframed)",
+      "duration": "Dauer",
+      "bookThisLook": "Diesen Look buchen",
+      "waSendInspo": "Inspo per WhatsApp senden",
+      "close": "Schließen",
+      "externalNotice": "Öffnet einen externen Buchungs- oder Messaging-Dienst."
+    }
+  },
   "footer": {
     "skipLink": "Zum Inhalt springen",
     "notice": "Buchungen laufen über die eigene Plattform des jeweiligen Partnerstudios (EasyWeek & Treatwell).",

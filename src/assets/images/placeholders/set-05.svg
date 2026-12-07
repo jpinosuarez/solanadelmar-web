@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="Red Velvet Gellack placeholder">
+  <title>Red Velvet Gellack</title>
+  <rect width="800" height="1000" fill="#6E1E3B"/>
+  <ellipse cx="400" cy="480" rx="300" ry="360" fill="#54152C"/>
+  <path d="M400 200c-90 0-140 120-140 280s54 300 140 300 140-140 140-300-50-280-140-280Z" fill="#EAB0C8" stroke="#2A0B16" stroke-width="6"/>
+  <path d="M330 290c-22 62-26 220 0 340" stroke="#F6DCE7" stroke-width="24" stroke-linecap="round" fill="none" opacity="0.65"/>
+  <path d="M610 230c5 30 10 46 40 51-30 5-35 21-40 51-5-30-10-46-40-51 30-5 35-21 40-51Z" fill="#C9D863"/>
+  <text x="400" y="940" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" letter-spacing="7" fill="#F6DCE7">RED VELVET</text>
+</svg>

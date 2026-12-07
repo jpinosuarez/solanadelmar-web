@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-label="Pastel swirl Gellack placeholder">
+  <title>Pastel Swirl Gellack</title>
+  <rect width="800" height="800" fill="#FCFBF0"/>
+  <circle cx="400" cy="400" r="130" fill="#F6DCE7"/>
+  <path d="M110 520c150-230 330-230 470-10s330 200 260-40" fill="none" stroke="#EAB0C8" stroke-width="40" stroke-linecap="round"/>
+  <path d="M130 330c130-150 300-150 430 0" fill="none" stroke="#C9D863" stroke-width="34" stroke-linecap="round"/>
+  <path d="M400 320c-42 0-62 80-62 160 0-80 20-160 62-160 42 0 62 80 62 160 0-80-20-160-62-160Z" fill="#6E1E3B" opacity="0.15"/>
+  <path d="M640 200c4 24 8 36 30 40-22 4-26 16-30 40-4-24-8-36-30-40 22-4 26-16 30-40Z" fill="#6E1E3B" opacity="0.4"/>
+  <text x="400" y="740" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" letter-spacing="6" fill="#6E1E3B">PASTEL SWIRL</text>
+</svg>

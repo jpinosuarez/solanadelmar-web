@@ -18,5 +18,6 @@
   - [x] `LinksLayout` + `/links` + `/de/links` (4 pill actions, `<details>` Treatwell guide, `data-lang-switch`).
   - [x] `/impressum` (§ 5 DDG), `/datenschutz` (DSGVO Art. 13 / § 25 TDDDG), `/404` (noindex).
   - [x] Removed `SmokeTest`; disabled React integration → 0 KB JS. `astro check` 0/0/0, build 7 routes.
-- [ ] Phase 3: re-enable `react()`, build `PortfolioGallery.tsx` (`client:visible`) + `BookingRouterModal.tsx` (`client:idle`); wire `#portfolio`, Locations, and `open-booking-router`.
+- [x] Phase 3 – Block 3.1 (branch `feat/portfolio-gallery`): re-enabled `react()`; 8 SVG placeholders + 8 bilingual `portfolio` entries; i18n `portfolio`; `.card-hover`; `PortfolioGallery.tsx` (`client:visible`, filters + 3-row bento + portal lightbox) + `PortfolioSection.astro` mounted on `/` & `/de/`. `astro check` 0/0/0, build 7 routes, 8 SVGs passthrough.
+- [ ] Phase 3 – Block 3.2: `BookingRouterModal.tsx` (`client:idle`) listening to `open-booking-router` (neighborhood router + Treatwell Booking Guard + WhatsApp rescue); mount + wire `[data-open-booking]`; add `#locations` section.
 - [ ] Phase 4: real photography, QA, go-live (legal details, domain, CSP).

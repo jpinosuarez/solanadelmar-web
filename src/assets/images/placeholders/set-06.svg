@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-label="Bubblegum BIAB French tip placeholder">
+  <title>Bubblegum BIAB French Tip</title>
+  <rect width="800" height="800" fill="#F6DCE7"/>
+  <circle cx="400" cy="430" r="280" fill="#FCFBF0" opacity="0.5"/>
+  <path d="M400 150c-70 0-112 120-112 300s44 260 112 260 112-100 112-260-42-300-112-300Z" fill="#EAB0C8" stroke="#6E1E3B" stroke-width="6"/>
+  <ellipse cx="400" cy="236" rx="88" ry="62" fill="#FCFBF0"/>
+  <path d="M400 236c-30 0-88-8-88-62 40 20 136 20 176 0 0 54-58 62-88 62Z" fill="#FCFBF0"/>
+  <path d="M610 610c4 24 8 36 30 40-22 4-26 16-30 40-4-24-8-36-30-40 22-4 26-16 30-40Z" fill="#C9D863"/>
+  <text x="400" y="740" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" letter-spacing="5" fill="#6E1E3B">BIAB FRENCH TIP</text>
+</svg>

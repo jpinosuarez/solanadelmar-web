@@ -1,0 +1,31 @@
+{
+  "id": "set-01-milky-biab",
+  "title": {
+    "en": "Milky BIAB & Cuticle Perfection",
+    "de": "Milky BIAB & perfekte Nagelhaut"
+  },
+  "category": "biab",
+  "image": "../../assets/images/placeholders/set-01.svg",
+  "alt": {
+    "en": "Placeholder: soft milky pink BIAB almond nail with a sculpted cuticle line.",
+    "de": "Platzhalter: weicher milky-rosé BIAB-Mandel-Nagel mit modellierter Nagelhautlinie."
+  },
+  "technique": {
+    "en": "Sculpted milky builder gel over the natural nail with a precise, clean cuticle line.",
+    "de": "Modelliertes milky Builder Gel auf dem Naturnagel mit präziser, sauberer Nagelhautlinie."
+  },
+  "estimatedDuration": "1h 10m – 1h 20m",
+  "bookingHints": {
+    "charlottenburg": {
+      "en": "Book \"Builder Gel / BIAB Color\" on EasyWeek via the direct link to Solana.",
+      "de": "Buche „Builder Gel / BIAB Color“ auf EasyWeek über den Direktlink zu Solana."
+    },
+    "prenzlauerBerg": {
+      "en": "On Treatwell choose \"mit BIAB/Builder Gel + eine Farbe\", pick \"Nail Artist\" in \"EXPERTEN WÄHLEN\", then \"Solana\".",
+      "de": "Wähle auf Treatwell „mit BIAB/Builder Gel + eine Farbe“, im Fenster „EXPERTEN WÄHLEN“ die Stufe „Nail Artist“ und dann „Solana“."
+    }
+  },
+  "featured": true,
+  "order": 1,
+  "aspectVariant": "portrait"
+}

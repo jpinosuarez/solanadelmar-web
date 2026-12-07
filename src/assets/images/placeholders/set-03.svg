@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="Soft Almond Gel-X placeholder">
+  <title>Soft Almond Gel-X</title>
+  <rect width="800" height="1000" fill="#EAB0C8"/>
+  <circle cx="400" cy="480" r="320" fill="#F6DCE7" opacity="0.55"/>
+  <path d="M400 170c-72 0-116 122-116 306s46 284 116 284 116-100 116-284S472 170 400 170Z" fill="#FCFBF0" stroke="#6E1E3B" stroke-width="6"/>
+  <path d="M400 210c-46 0-74 96-74 250s30 240 74 240" fill="none" stroke="#EAB0C8" stroke-width="16" stroke-linecap="round" opacity="0.7"/>
+  <circle cx="356" cy="330" r="15" fill="#C9D863"/>
+  <circle cx="444" cy="650" r="15" fill="#6E1E3B" opacity="0.55"/>
+  <path d="M600 260c4 26 8 40 34 44-26 4-30 18-34 44-4-26-8-40-34-44 26-4 30-18 34-44Z" fill="#C9D863"/>
+  <text x="400" y="940" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" letter-spacing="6" fill="#6E1E3B">ALMOND GEL-X</text>
+</svg>

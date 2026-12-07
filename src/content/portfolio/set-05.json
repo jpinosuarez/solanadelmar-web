@@ -1,0 +1,31 @@
+{
+  "id": "set-05-red-velvet-gellack",
+  "title": {
+    "en": "Red Velvet Gellack",
+    "de": "Red Velvet Gellack"
+  },
+  "category": "gellack",
+  "image": "../../assets/images/placeholders/set-05.svg",
+  "alt": {
+    "en": "Placeholder: deep velvet-red gel polish with a high-gloss top coat.",
+    "de": "Platzhalter: tiefes samtrotes Gellack mit hochglänzendem Top Coat."
+  },
+  "technique": {
+    "en": "Deep velvet-red gel polish with a high-gloss, long-wear top coat.",
+    "de": "Tiefes Samtrot in Gellack mit hochglänzendem, langlebigem Top Coat."
+  },
+  "estimatedDuration": "30 – 40 min",
+  "bookingHints": {
+    "charlottenburg": {
+      "en": "Book \"Shellac Complete\" on EasyWeek via the direct link to Solana.",
+      "de": "Buche „Shellac Complete“ auf EasyWeek über den Direktlink zu Solana."
+    },
+    "prenzlauerBerg": {
+      "en": "On Treatwell choose \"mit Gellack + eine Farbe\", pick \"Nail Artist\" in \"EXPERTEN WÄHLEN\", then \"Solana\".",
+      "de": "Wähle auf Treatwell „mit Gellack + eine Farbe“, im Fenster „EXPERTEN WÄHLEN“ „Nail Artist“, dann „Solana“."
+    }
+  },
+  "featured": false,
+  "order": 5,
+  "aspectVariant": "portrait"
+}

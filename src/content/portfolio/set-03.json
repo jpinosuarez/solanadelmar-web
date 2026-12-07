@@ -1,0 +1,31 @@
+{
+  "id": "set-03-soft-almond-gelx",
+  "title": {
+    "en": "Soft Almond Gel-X",
+    "de": "Weiche Almond Gel-X"
+  },
+  "category": "gel-x",
+  "image": "../../assets/images/placeholders/set-03.svg",
+  "alt": {
+    "en": "Placeholder: full-cover Gel-X extensions shaped into a soft almond with a natural apex.",
+    "de": "Platzhalter: Full-Cover-Gel-X-Extensions in weicher Mandelform mit natürlichem Apex."
+  },
+  "technique": {
+    "en": "Full-cover Gel-X extensions shaped into a soft almond with a natural apex and clean sidewalls.",
+    "de": "Full-Cover-Gel-X-Extensions in weicher Mandelform mit natürlichem Apex und sauberen Seitenwänden."
+  },
+  "estimatedDuration": "1h 20m – 1h 40m",
+  "bookingHints": {
+    "charlottenburg": {
+      "en": "Book \"Gel X Extension\" on EasyWeek via the direct link to Solana.",
+      "de": "Buche „Gel X Extension“ auf EasyWeek über den Direktlink zu Solana."
+    },
+    "prenzlauerBerg": {
+      "en": "Message Solana on WhatsApp before booking extensions at Unframed to confirm timing and service.",
+      "de": "Schreib Solana vorab per WhatsApp, um Option und Timing für Extensions bei Unframed zu klären."
+    }
+  },
+  "featured": false,
+  "order": 3,
+  "aspectVariant": "portrait"
+}

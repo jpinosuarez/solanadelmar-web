@@ -7,6 +7,10 @@ interface Props {
 
 const { variant = 'bottom', class: className = '' } = Astro.props;
 
+// Sub-pixel seam guard: pull top waves up / bottom waves down by 1px so
+// high-DPI displays never show a hairline gap against same-color neighbors.
+const seamFix = variant === 'top' ? '-mb-px' : '-mt-px';
+
 const paths: Record<'top' | 'bottom', string> = {
   bottom: 'M0,18 C240,34 480,-2 720,16 C960,34 1200,-2 1440,18 L1440,48 L0,48 Z',
   top: 'M0,0 L1440,0 L1440,18 C1200,-2 960,34 720,16 C480,-2 240,34 0,18 Z',
@@ -18,7 +22,7 @@ const paths: Record<'top' | 'bottom', string> = {
   focusable="false"
   viewBox="0 0 1440 48"
   preserveAspectRatio="none"
-  class={`pointer-events-none block h-7 w-full md:h-11 ${className}`}
+  class={`pointer-events-none block w-full h-7 md:h-11 ${seamFix} ${className}`}
 >
   <path d={paths[variant]} fill="currentColor" />
 </svg>

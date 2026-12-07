@@ -1,0 +1,31 @@
+{
+  "id": "set-02-chrome-gellack",
+  "title": {
+    "en": "Glazed Chrome Gellack",
+    "de": "Glazed Chrome Gellack"
+  },
+  "category": "gellack",
+  "image": "../../assets/images/placeholders/set-02.svg",
+  "alt": {
+    "en": "Placeholder: glossy glazed chrome gel polish with a mirror shine.",
+    "de": "Platzhalter: glänzendes Chrome-Gellack mit Spiegelglanz."
+  },
+  "technique": {
+    "en": "Glossy gel polish base finished with a chrome-glaze effect and mirror-shine top coat.",
+    "de": "Glänzendes Gellack-Finish mit Chrome-Glaze-Effekt und spiegelndem Top Coat."
+  },
+  "estimatedDuration": "35 – 40 min",
+  "bookingHints": {
+    "charlottenburg": {
+      "en": "Book \"Shellac Complete\" on EasyWeek via the direct link to Solana.",
+      "de": "Buche „Shellac Complete“ auf EasyWeek über den Direktlink zu Solana."
+    },
+    "prenzlauerBerg": {
+      "en": "On Treatwell choose \"mit Gellack + eine Farbe\"; for chrome add \"+ Simple Design/Chrome\", then \"Nail Artist\" → \"Solana\".",
+      "de": "Wähle auf Treatwell „mit Gellack + eine Farbe“; für Chrome zusätzlich „+ Simple Design/Chrome“, dann „Nail Artist“ → „Solana“."
+    }
+  },
+  "featured": false,
+  "order": 2,
+  "aspectVariant": "square"
+}

@@ -19,9 +19,10 @@ const portfolio = defineCollection({
       technique: localizedTextSchema,
       estimatedDuration: z.string(),
       bookingHints: z.object({
-        charlottenburg: z.string(),
-        prenzlauerBerg: z.string(),
+        charlottenburg: localizedTextSchema,
+        prenzlauerBerg: localizedTextSchema,
       }),
+      aspectVariant: z.enum(['portrait', 'square', 'wide']).default('portrait'),
       featured: z.boolean().default(false),
       order: z.number().int().nonnegative(),
     }),

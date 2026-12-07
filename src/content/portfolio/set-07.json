@@ -1,0 +1,31 @@
+{
+  "id": "set-07-natural-biab-nude",
+  "title": {
+    "en": "Natural BIAB Nude",
+    "de": "Natural BIAB Nude"
+  },
+  "category": "biab",
+  "image": "../../assets/images/placeholders/set-07.svg",
+  "alt": {
+    "en": "Placeholder: sheer nude builder gel for a healthy natural nail look.",
+    "de": "Platzhalter: transparentes Nude-Builder-Gel für einen gesunden Naturnagel-Look."
+  },
+  "technique": {
+    "en": "Sheer nude builder gel for a healthy, natural look with a clean cuticle finish.",
+    "de": "Transparentes Nude-Builder-Gel für einen gesunden Naturnagel-Look mit sauberem Nagelhautabschluss."
+  },
+  "estimatedDuration": "1h 00m – 1h 15m",
+  "bookingHints": {
+    "charlottenburg": {
+      "en": "Book \"BIAB Natural\" on EasyWeek via the direct link to Solana.",
+      "de": "Buche „BIAB Natural“ auf EasyWeek über den Direktlink zu Solana."
+    },
+    "prenzlauerBerg": {
+      "en": "On Treatwell choose \"mit BIAB/Builder Gel + eine Farbe\" and request a sheer/natural finish, then \"Solana\".",
+      "de": "Wähle auf Treatwell „mit BIAB/Builder Gel + eine Farbe“ und wünsch ein transparentes Finish, dann „Solana“."
+    }
+  },
+  "featured": false,
+  "order": 7,
+  "aspectVariant": "portrait"
+}

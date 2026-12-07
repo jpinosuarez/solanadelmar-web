@@ -1,0 +1,31 @@
+{
+  "id": "set-04-glazed-gelx-chrome",
+  "title": {
+    "en": "Glazed Gel-X with Chrome Detail",
+    "de": "Glazed Gel-X mit Chrome-Detail"
+  },
+  "category": "gel-x",
+  "image": "../../assets/images/placeholders/set-04.svg",
+  "alt": {
+    "en": "Placeholder: a row of glazed Gel-X almond nails with hand-placed chrome accents.",
+    "de": "Platzhalter: eine Reihe glazed Gel-X-Mandel-Nägel mit handgesetzten Chrome-Akzenten."
+  },
+  "technique": {
+    "en": "Gel-X extensions with a glazed finish and hand-placed chrome accents on top.",
+    "de": "Gel-X-Extensions mit Glaze-Finish und handgesetzten Chrome-Akzenten on top."
+  },
+  "estimatedDuration": "1h 30m – 1h 45m",
+  "bookingHints": {
+    "charlottenburg": {
+      "en": "Book \"Gel X Extension\" on EasyWeek and ask about a design add-on for the chrome accents.",
+      "de": "Buche „Gel X Extension“ auf EasyWeek und frag nach einem Design-Zusatz für die Chrome-Akzente."
+    },
+    "prenzlauerBerg": {
+      "en": "Extensions at Unframed are confirmed via WhatsApp first; Solana will guide the chrome design.",
+      "de": "Extensions bei Unframed werden vorab per WhatsApp bestätigt; Solana berät zum Chrome-Design."
+    }
+  },
+  "featured": true,
+  "order": 4,
+  "aspectVariant": "wide"
+}

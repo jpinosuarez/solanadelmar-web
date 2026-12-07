@@ -1,0 +1,83 @@
+---
+import { getCollection } from 'astro:content';
+import { getImage } from 'astro:assets';
+import { getUI, type Locale } from '../../i18n/ui';
+import OrganicWave from '../ui/OrganicWave.astro';
+import SparkleIcon from '../ui/SparkleIcon.astro';
+import PortfolioGallery, { type PortfolioGalleryItem } from '../islands/PortfolioGallery';
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'en' } = Astro.props;
+const ui = getUI(locale);
+
+const entries = (await getCollection('portfolio')).sort((a, b) => a.data.order - b.data.order);
+
+const items: PortfolioGalleryItem[] = await Promise.all(
+  entries.map(async (entry) => {
+    // SVG placeholders pass through getImage unchanged; dimensions come from the source metadata.
+    const optimized = await getImage({ src: entry.data.image, format: 'svg' });
+    return {
+      id: entry.data.id,
+      title: entry.data.title[locale],
+      category: entry.data.category,
+      aspectVariant: entry.data.aspectVariant,
+      image: {
+        src: optimized.src,
+        width: entry.data.image.width,
+        height: entry.data.image.height,
+      },
+      alt: entry.data.alt[locale],
+      technique: entry.data.technique[locale],
+      estimatedDuration: entry.data.estimatedDuration,
+      bookingHints: {
+        charlottenburg: entry.data.bookingHints.charlottenburg[locale],
+        prenzlauerBerg: entry.data.bookingHints.prenzlauerBerg[locale],
+      },
+      featured: entry.data.featured,
+      order: entry.data.order,
+    };
+  })
+);
+---
+
+<section
+  id="portfolio"
+  class="relative overflow-hidden bg-blush py-16 text-ink md:py-24"
+  aria-labelledby="portfolio-heading"
+>
+  <OrganicWave variant="top" class="absolute inset-x-0 top-0 z-10 text-brand" />
+  <OrganicWave variant="bottom" class="absolute inset-x-0 bottom-0 z-10 text-ink" />
+
+  <div class="relative z-20 mx-auto max-w-6xl px-4 sm:px-6">
+    <div class="max-w-2xl">
+      <p class="inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.12em] text-brand">
+        <SparkleIcon size={14} class="text-ink" />
+        {ui.portfolio.eyebrow}
+      </p>
+      <h2
+        id="portfolio-heading"
+        class="mt-4 font-display text-[2rem] font-extrabold leading-tight tracking-tight text-brand sm:text-4xl md:text-5xl"
+      >
+        {ui.portfolio.title}
+      </h2>
+      <p class="mt-4 text-base leading-relaxed text-ink md:text-lg">{ui.portfolio.subtitle}</p>
+    </div>
+
+    <div class="mt-8">
+      <PortfolioGallery
+        client:visible
+        locale={locale}
+        items={items}
+        ui={{
+          filtersLabel: ui.portfolio.filtersLabel,
+          filters: ui.portfolio.filters,
+          badges: ui.portfolio.badges,
+          lightbox: ui.portfolio.lightbox,
+        }}
+      />
+    </div>
+  </div>
+</section>

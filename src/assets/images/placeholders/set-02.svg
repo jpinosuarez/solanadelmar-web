@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-label="Glazed Chrome Gellack placeholder">
+  <title>Glazed Chrome Gellack</title>
+  <defs>
+    <linearGradient id="s2chrome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FCFBF0"/>
+      <stop offset="0.5" stop-color="#F6DCE7"/>
+      <stop offset="1" stop-color="#EAB0C8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="#F6DCE7"/>
+  <circle cx="650" cy="140" r="96" fill="#FCFBF0" opacity="0.6"/>
+  <rect x="140" y="180" width="520" height="110" rx="55" fill="url(#s2chrome)"/>
+  <rect x="140" y="345" width="520" height="110" rx="55" fill="url(#s2chrome)"/>
+  <rect x="140" y="510" width="520" height="110" rx="55" fill="url(#s2chrome)"/>
+  <rect x="180" y="205" width="200" height="20" rx="10" fill="#FCFBF0" opacity="0.85"/>
+  <rect x="180" y="370" width="200" height="20" rx="10" fill="#FCFBF0" opacity="0.85"/>
+  <rect x="180" y="535" width="200" height="20" rx="10" fill="#FCFBF0" opacity="0.85"/>
+  <path d="M120 250c3 20 6 30 26 33-20 3-23 13-26 33-3-20-6-30-26-33 20-3 23-13 26-33Z" fill="#C9D863"/>
+  <text x="400" y="740" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" letter-spacing="6" fill="#6E1E3B">CHROME GELLACK</text>
+</svg>
