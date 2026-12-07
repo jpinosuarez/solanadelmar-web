@@ -28,6 +28,15 @@
 }
 
 @layer base {
+  /* Prevent any horizontal viewport overflow. Use `clip` (not `hidden`) so the
+     sticky Navbar keeps working — `hidden` would create a scroll container. */
+  html,
+  body,
+  main {
+    overflow-x: clip;
+    max-width: 100%;
+  }
+
   html {
     /* Offset anchor scrolling around the sticky header and the mobile bottom bar. */
     scroll-padding-top: 88px;

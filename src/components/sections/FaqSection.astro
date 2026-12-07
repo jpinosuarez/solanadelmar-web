@@ -1,0 +1,62 @@
+---
+import { getCollection } from 'astro:content';
+import { getUI, type Locale } from '../../i18n/ui';
+import SectionHeading from '../ui/SectionHeading.astro';
+import Button from '../ui/Button.astro';
+import { buildWhatsAppUrl } from '../../lib/whatsapp';
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'en' } = Astro.props;
+const ui = getUI(locale);
+
+const faqs = (await getCollection('faqs')).sort((a, b) => a.data.order - b.data.order);
+const whatsappUrl = buildWhatsAppUrl({ locale });
+---
+
+<section id="faq" class="border-t border-brand/15 bg-surface py-16 md:py-24" aria-labelledby="faq-heading">
+  <div class="mx-auto grid max-w-6xl gap-12 px-4 sm:px-6 lg:grid-cols-12">
+    <!-- Heading + WhatsApp rescue card -->
+    <div class="lg:col-span-4">
+      <SectionHeading eyebrow={ui.faq.eyebrow} title={ui.faq.title} id="faq-heading" />
+
+      <div class="mt-8 rounded-3xl border border-brand/25 bg-canvas p-5">
+        <p class="font-sans text-lg font-bold text-brand">{ui.faq.waTitle}</p>
+        <p class="mt-2 text-sm leading-relaxed text-muted">{ui.faq.waBody}</p>
+        <div class="mt-4">
+          <Button variant="accent" href={whatsappUrl} target="_blank" rel="noopener noreferrer">
+            {ui.faq.waCta}
+          </Button>
+        </div>
+        <p class="mt-3 text-xs text-muted">{ui.faq.waNotice}</p>
+      </div>
+    </div>
+
+    <!-- FAQ accordions -->
+    <div class="lg:col-span-8">
+      <ul class="space-y-3">
+        {
+          faqs.map((faq, index) => (
+            <li>
+              <details
+                class="group rounded-2xl border border-brand/20 bg-canvas px-5 py-4"
+                open={index === 0}
+              >
+                <summary class="flex cursor-pointer list-none items-center justify-between gap-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand [&::-webkit-details-marker]:hidden">
+                  <span class="text-sm font-bold text-brand md:text-base">{faq.data.question[locale]}</span>
+                  <span
+                    aria-hidden="true"
+                    class="grid h-6 w-6 shrink-0 place-items-center rounded-full border border-brand/20 text-sm font-bold text-brand transition-transform duration-200 ease-out group-open:rotate-45 motion-reduce:transition-none"
+                  >+</span>
+                </summary>
+                <p class="mt-3 text-sm leading-relaxed text-muted md:text-base">{faq.data.answer[locale]}</p>
+              </details>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </div>
+</section>

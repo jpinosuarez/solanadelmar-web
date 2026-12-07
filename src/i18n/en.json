@@ -42,6 +42,33 @@
     }
   },
   "marquee": "BIAB ✦ Gellack / Shellac ✦ Gel-X Extensions ✦ Combined Manicure ✦ Prenzlauer Berg ✦ Charlottenburg ✦ Nail Care First ✦",
+  "about": {
+    "eyebrow": "ABOUT ME · PHILOSOPHY",
+    "title": "Nail care always comes first.",
+    "bio": "With 7 years of experience in the nail industry, I've developed a passion for combining artistry with nail health and care. My approach is rooted in the belief that beautiful nails start with healthy natural nails. I focus on precise techniques, meticulous hygiene and personalised care, while bringing creativity and attention to detail to every set. For me, nail care always comes first.",
+    "polaroidTag": "7 Years in Nails",
+    "polaroidCaption": "Solana del Mar",
+    "polaroidSub": "Prenzlauer Berg · Charlottenburg",
+    "pillars": [
+      "7 Years of Experience",
+      "Natural Nail Health First",
+      "Meticulous Hygiene",
+      "Bespoke Detail & Precision"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "VERIFIED CLIENT LOVE · GOOGLE & TREATWELL",
+    "title": "Words from Berlin Clients",
+    "swipeHint": "Swipe to read more →"
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Good to Know Before Your Appointment",
+    "waTitle": "Custom nail art or unsure which option to pick?",
+    "waBody": "Send me your reference photo on WhatsApp before booking and I'll tell you the exact service to choose.",
+    "waCta": "Ask Solana on WhatsApp",
+    "waNotice": "Opens WhatsApp (external messaging provider)."
+  },
   "tokens": {
     "heading": "Contrast token smoke test",
     "description": "OKLCH semantic tokens rendered on their approved WCAG pairs, with self-hosted Bricolage Grotesque display type.",

@@ -1,0 +1,84 @@
+---
+import { getUI, type Locale } from '../../i18n/ui';
+import SparkleIcon from '../ui/SparkleIcon.astro';
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'en' } = Astro.props;
+const ui = getUI(locale);
+---
+
+<section
+  id="about"
+  class="relative overflow-hidden bg-ink py-16 text-canvas md:py-24"
+  aria-labelledby="about-heading"
+>
+  <!-- Decorative organic blob, clipped into the bottom-right corner -->
+  <svg
+    aria-hidden="true"
+    focusable="false"
+    viewBox="0 0 200 200"
+    class="pointer-events-none absolute -bottom-24 -right-24 h-80 w-80 text-blush opacity-12"
+  >
+    <path
+      d="M44,14 C86,-6 150,10 172,48 C196,88 184,140 148,168 C108,198 52,190 24,154 C-2,120 6,64 24,36 C30,26 28,23 44,14 Z"
+      fill="currentColor"
+    />
+  </svg>
+
+  <div class="relative mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 md:grid-cols-12">
+    <!-- Polaroid column -->
+    <div class="md:col-span-5">
+      <figure
+        class="mx-auto max-w-[310px] -rotate-2 rounded-3xl border border-blush/40 bg-surface p-4 pb-6 text-ink transition-transform duration-200 ease-out hover:rotate-0 motion-reduce:rotate-0"
+      >
+        <div
+          data-photo-slot="about-polaroid"
+          class="relative aspect-[4/5] w-full overflow-hidden rounded-2xl border border-ink bg-gradient-to-br from-blush/40 via-surface to-canvas"
+        >
+          <span
+            class="absolute left-3 top-3 inline-flex items-center rounded-full border border-ink bg-accent px-3 py-1 text-[0.6rem] font-bold uppercase tracking-[0.12em] text-ink"
+          >{ui.about.polaroidTag}</span>
+          <div class="absolute inset-0 flex flex-col items-center justify-center px-4 text-center">
+            <div
+              class="mb-3 flex h-16 w-16 items-center justify-center rounded-full border border-ink bg-brand font-display text-xl font-extrabold text-accent"
+            >SM</div>
+            <p class="text-base font-extrabold text-brand">{ui.about.polaroidCaption}</p>
+          </div>
+        </div>
+        <figcaption class="mt-4 text-center text-xs font-semibold uppercase tracking-[0.14em] text-muted">
+          {ui.about.polaroidSub}
+        </figcaption>
+      </figure>
+    </div>
+
+    <!-- Copy column -->
+    <div class="md:col-span-7">
+      <p class="inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.12em] text-accent">
+        <SparkleIcon size={14} class="text-accent" />
+        {ui.about.eyebrow}
+      </p>
+      <h2
+        id="about-heading"
+        class="mt-4 font-display font-bold text-[2rem] tracking-[-0.02em] text-canvas md:text-5xl"
+      >
+        {ui.about.title}
+      </h2>
+      <p class="mt-5 max-w-[60ch] text-base leading-relaxed text-canvas/90 md:text-lg">
+        {ui.about.bio}
+      </p>
+      <ul class="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-2">
+        {
+          ui.about.pillars.map((pillar) => (
+            <li class="flex items-center gap-2 rounded-2xl border border-blush/35 bg-brand/35 px-4 py-3 text-sm font-semibold text-canvas">
+              <SparkleIcon size={14} class="shrink-0 text-accent" />
+              <span>{pillar}</span>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </div>
+</section>

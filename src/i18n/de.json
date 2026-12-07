@@ -42,6 +42,33 @@
     }
   },
   "marquee": "BIAB ✦ Gellack / Shellac ✦ Nagelmodellage / Gel-X ✦ Kombinierte Maniküre ✦ Prenzlauer Berg ✦ Charlottenburg ✦ Nail Care First ✦",
+  "about": {
+    "eyebrow": "ÜBER MICH · PHILOSOPHIE",
+    "title": "Nail care always comes first.",
+    "bio": "Mit 7 Jahren Erfahrung in der Nagelbranche verbinde ich präzise Nail Art mit nachhaltiger Nagelgesundheit und Pflege. Mein Ansatz basiert auf der Überzeugung, dass schöne Nägel immer mit gesunden Naturnägeln beginnen. Ich arbeite mit höchster Präzision, kompromissloser Hygiene und individueller Beratung. Für mich steht Nagelpflege immer an erster Stelle.",
+    "polaroidTag": "7 Jahre Erfahrung",
+    "polaroidCaption": "Solana del Mar",
+    "polaroidSub": "Prenzlauer Berg · Charlottenburg",
+    "pillars": [
+      "7 Jahre Erfahrung",
+      "Gesunde Naturnägel im Fokus",
+      "Kompromisslose Hygiene",
+      "Präzision & Liebe zum Detail"
+    ]
+  },
+  "reviews": {
+    "eyebrow": "ECHTE KUNDENSTIMMEN · GOOGLE & TREATWELL",
+    "title": "Bewertungen aus Berlin",
+    "swipeHint": "Zum Lesen wischen →"
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Wichtiges vor deinem Termin",
+    "waTitle": "Individuelles Design oder unsicher beim Service?",
+    "waBody": "Schick mir dein Inspirationsfoto vorab per WhatsApp – ich sage dir genau, welchen Service du auswählen solltest.",
+    "waCta": "Solana per WhatsApp fragen",
+    "waNotice": "Weiterleitung zu WhatsApp (externer Dienst)."
+  },
   "tokens": {
     "heading": "Kontrast-Token-Smoke-Test",
     "description": "OKLCH-semantische Tokens auf ihren zugelassenen WCAG-Paaren, mit selbst gehosteter Display-Schrift Bricolage Grotesque.",

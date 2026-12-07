@@ -40,7 +40,7 @@ const ui = getUI(locale);
         {ui.hero.subtitle}
       </p>
 
-      <div class="mt-8 flex flex-wrap items-center gap-3">
+      <div class="mt-8 hidden items-center gap-3 md:flex">
         <Button variant="accent" data-open-booking>{ui.hero.primaryCta}</Button>
         <Button variant="outline" href="#portfolio">{ui.hero.secondaryCta}</Button>
       </div>
@@ -65,7 +65,7 @@ const ui = getUI(locale);
           aria-hidden="true"
           focusable="false"
           viewBox="0 0 200 200"
-          class="pointer-events-none absolute -top-8 -right-10 h-64 w-64 text-blush-soft"
+          class="pointer-events-none absolute inset-0 h-full w-full scale-105 text-blush-soft"
         >
           <path
             d="M44,14 C86,-6 150,10 172,48 C196,88 184,140 148,168 C108,198 52,190 24,154 C-2,120 6,64 24,36 C30,26 28,23 44,14 Z"
