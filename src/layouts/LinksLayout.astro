@@ -2,6 +2,7 @@
 import { Font } from 'astro:assets';
 import '../styles/global.css';
 import { getUI, type Locale } from '../i18n/ui';
+import LogoWordmark from '../components/ui/LogoWordmark.astro';
 
 interface Props {
   locale: Locale;
@@ -35,6 +36,9 @@ const chipInactive = 'text-muted hover:bg-brand/5 hover:text-brand';
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <meta name="description" content={pageDescription} />
     <title>{pageTitle}</title>
     <link rel="canonical" href={canonical.href} />
@@ -60,8 +64,8 @@ const chipInactive = 'text-muted hover:bg-brand/5 hover:text-brand';
     </a>
 
     <div class="mx-auto flex max-w-[420px] items-center justify-between px-4 pt-5">
-      <a href={isEn ? '/' : '/de/'} class="text-xs font-semibold uppercase tracking-[0.14em] text-muted transition-colors hover:text-brand focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">
-        {ui.brand.name}
+      <a href={isEn ? '/' : '/de/'} class="inline-flex items-center rounded-full text-muted transition-colors hover:text-brand focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand" aria-label={ui.brand.name}>
+        <LogoWordmark decorative class="h-5 w-auto max-w-[155px] text-brand" />
       </a>
       <div class="flex items-center gap-1" role="group" aria-label={ui.nav.language}>
         <a href={enHref} data-lang-switch aria-current={isEn ? 'page' : undefined} class={`${chipBase} ${isEn ? chipActive : chipInactive}`}>EN</a>
