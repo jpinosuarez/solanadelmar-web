@@ -19,6 +19,7 @@ const deUrl = new URL('/de/links', site);
 const canonical = isEn ? enUrl : deUrl;
 const pageTitle = title ?? ui.linksHub.metaTitle;
 const pageDescription = description ?? ui.linksHub.metaDescription;
+const ogLocaleAlternate = isEn ? 'de_DE' : 'en_GB';
 
 const enHref = '/links';
 const deHref = '/de/links';
@@ -46,6 +47,7 @@ const chipInactive = 'text-muted hover:bg-brand/5 hover:text-brand';
     <meta property="og:description" content={pageDescription} />
     <meta property="og:url" content={canonical.href} />
     <meta property="og:locale" content={ui.meta.ogLocale} />
+    <meta property="og:locale:alternate" content={ogLocaleAlternate} />
     <Font cssVariable="--font-bricolage-grotesque" preload />
     <Font cssVariable="--font-manrope" preload />
   </head>

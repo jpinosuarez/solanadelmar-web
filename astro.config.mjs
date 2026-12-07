@@ -1,5 +1,6 @@
 import { defineConfig, fontProviders } from 'astro/config';
 import react from '@astrojs/react';
+import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 
 function resolveSiteUrl(rawUrl) {
@@ -28,7 +29,21 @@ export default defineConfig({
   // React is enabled in Phase 3 strictly for the two islands:
   // PortfolioGallery (client:visible) and BookingRouterModal (client:idle).
   // All other sections remain static and ship zero client JS.
-  integrations: [react()],
+  // Sitemap emits sitemap-index.xml (+ sitemap-0.xml) with bilingual
+  // hreflang alternates; the client error page (404) is excluded.
+  integrations: [
+    react(),
+    sitemap({
+      filter: (page) => !page.includes('/404'),
+      i18n: {
+        defaultLocale: 'en',
+        locales: {
+          en: 'en',
+          de: 'de',
+        },
+      },
+    }),
+  ],
   vite: {
     plugins: [tailwindcss()]
   },
