@@ -10,16 +10,21 @@
     "location": "Berlin"
   },
   "nav": {
-    "home": "Home",
-    "book": "Book",
+    "label": "Main navigation",
+    "mobileLabel": "Primary actions",
+    "language": "Language",
+    "portfolio": "Portfolio",
+    "locations": "Locations",
     "about": "About",
-    "services": "Services"
+    "faq": "FAQ",
+    "book": "Book with Solana",
+    "bookMobile": "Book Appointment"
   },
   "hero": {
     "eyebrow": "Berlin · Charlottenburg & Prenzlauer Berg",
     "title": "Editorial nail artistry, nail-first care.",
     "subtitle": "BIAB, Gellack/Shellac & Gel-X extensions crafted with meticulous hygiene and 7 years of precision.",
-    "primaryCta": "Book a session",
+    "primaryCta": "Book with Solana",
     "secondaryCta": "Ask on WhatsApp"
   },
   "tokens": {

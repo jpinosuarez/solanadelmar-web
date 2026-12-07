@@ -1,0 +1,56 @@
+---
+export type ButtonVariant = 'accent' | 'brand' | 'outline';
+export type ButtonSize = 'sm' | 'md' | 'lg';
+
+interface Props {
+  variant?: ButtonVariant;
+  size?: ButtonSize;
+  /** When provided the button renders as an anchor element instead. */
+  href?: string;
+  type?: 'button' | 'submit' | 'reset';
+  class?: string;
+  children?: unknown;
+  /** Any additional HTML attributes (e.g. `data-open-booking`) are spread onto the root element. */
+  [attribute: string]: unknown;
+}
+
+const {
+  variant = 'accent',
+  size = 'md',
+  href,
+  type = 'button',
+  class: className = '',
+  ...rest
+} = Astro.props;
+
+const attributes = rest as Record<string, string | number | boolean | undefined | null>;
+
+const base =
+  'inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full font-semibold transition-all duration-200 ease-out hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand motion-reduce:transition-none motion-reduce:hover:translate-y-0';
+
+const variants: Record<ButtonVariant, string> = {
+  accent: 'border border-ink bg-accent text-ink hover:bg-accent-hover',
+  brand: 'border border-brand bg-brand text-canvas hover:bg-brand-hover',
+  outline: 'border border-brand bg-transparent text-brand hover:bg-blush-soft/60',
+};
+
+const sizes: Record<ButtonSize, string> = {
+  sm: 'min-h-10 px-4 py-2 text-sm',
+  md: 'min-h-12 px-6 py-3 text-sm md:text-base',
+  lg: 'min-h-14 px-8 py-4 text-base',
+};
+
+const classes = [base, variants[variant], sizes[size], className].filter(Boolean).join(' ');
+---
+
+{
+  href ? (
+    <a href={href} class={classes} {...attributes}>
+      <slot />
+    </a>
+  ) : (
+    <button type={type} class={classes} {...attributes}>
+      <slot />
+    </button>
+  )
+}

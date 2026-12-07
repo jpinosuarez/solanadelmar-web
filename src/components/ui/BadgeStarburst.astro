@@ -1,0 +1,22 @@
+---
+import SparkleIcon from './SparkleIcon.astro';
+
+interface Props {
+  /** Extra classes forwarded to the pill root. */
+  class?: string;
+}
+
+const { class: className = '' } = Astro.props;
+
+const classes = [
+  'inline-flex items-center gap-1.5 rounded-full border border-ink bg-accent px-3.5 py-1 text-xs font-semibold uppercase tracking-[0.1em] text-ink',
+  className,
+]
+  .filter(Boolean)
+  .join(' ');
+---
+
+<span class={classes}>
+  <SparkleIcon size={12} />
+  <slot />
+</span>
