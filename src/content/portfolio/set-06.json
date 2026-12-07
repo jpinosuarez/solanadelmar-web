@@ -1,0 +1,31 @@
+{
+  "id": "set-06-bubblegum-biab-french",
+  "title": {
+    "en": "Bubblegum BIAB French Tip",
+    "de": "Bubblegum BIAB French Tip"
+  },
+  "category": "biab",
+  "image": "../../assets/images/placeholders/set-06.svg",
+  "alt": {
+    "en": "Placeholder: soft pink BIAB base with a crisp white French tip.",
+    "de": "Platzhalter: weiches rosé BIAB-Fundament mit knackiger weißer French-Spitze."
+  },
+  "technique": {
+    "en": "Soft pink BIAB base with a crisp white French tip and subtle shaping.",
+    "de": "Weiches rosé BIAB-Fundament mit knackiger weißer French-Spitze und feiner Formgebung."
+  },
+  "estimatedDuration": "1h 10m – 1h 20m",
+  "bookingHints": {
+    "charlottenburg": {
+      "en": "Book \"Builder Gel / BIAB Color\" on EasyWeek via the direct link to Solana.",
+      "de": "Buche „Builder Gel / BIAB Color“ auf EasyWeek über den Direktlink zu Solana."
+    },
+    "prenzlauerBerg": {
+      "en": "On Treatwell choose \"mit BIAB/Builder Gel + eine Farbe\"; add a design for the French tip, then \"Nail Artist\" → \"Solana\".",
+      "de": "Wähle auf Treatwell „mit BIAB/Builder Gel + eine Farbe“; für die French-Spitze ein Design ergänzen, dann „Nail Artist“ → „Solana“."
+    }
+  },
+  "featured": false,
+  "order": 6,
+  "aspectVariant": "square"
+}

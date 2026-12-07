@@ -1,4 +1,5 @@
 import { defineConfig, fontProviders } from 'astro/config';
+import react from '@astrojs/react';
 import tailwindcss from '@tailwindcss/vite';
 
 function resolveSiteUrl(rawUrl) {
@@ -24,10 +25,10 @@ export default defineConfig({
       prefixDefaultLocale: false
     }
   },
-  // React integration is intentionally DISABLED during Phase 2 (zero-JS core).
-  // Re-enable `react()` in Phase 3 when the two islands (PortfolioGallery,
-  // BookingRouterModal) are introduced.
-  integrations: [],
+  // React is enabled in Phase 3 strictly for the two islands:
+  // PortfolioGallery (client:visible) and BookingRouterModal (client:idle).
+  // All other sections remain static and ship zero client JS.
+  integrations: [react()],
   vite: {
     plugins: [tailwindcss()]
   },

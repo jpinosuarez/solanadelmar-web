@@ -27,6 +27,30 @@
   }
 }
 
+@layer components {
+  /* Editorial card micro-interaction: a subtle lift on hover, disabled under
+     reduced-motion. Used by PortfolioGallery cards — no heavy drop shadows. */
+  .card-hover {
+    transition-property: transform, border-color, background-color;
+    transition-duration: 200ms;
+    transition-timing-function: ease-out;
+  }
+
+  .card-hover:hover {
+    transform: translateY(-0.125rem);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .card-hover {
+      transition: none;
+    }
+
+    .card-hover:hover {
+      transform: none;
+    }
+  }
+}
+
 @layer base {
   /* Prevent any horizontal viewport overflow. Use `clip` (not `hidden`) so the
      sticky Navbar keeps working — `hidden` would create a scroll container. */

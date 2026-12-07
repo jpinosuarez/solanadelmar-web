@@ -1,0 +1,31 @@
+{
+  "id": "set-08-pastel-swirl-gellack",
+  "title": {
+    "en": "Pastel Swirl Gellack",
+    "de": "Pastell-Swirl Gellack"
+  },
+  "category": "gellack",
+  "image": "../../assets/images/placeholders/set-08.svg",
+  "alt": {
+    "en": "Placeholder: soft pastel gel polish with hand-painted swirl art.",
+    "de": "Platzhalter: weiches Pastell-Gellack mit handgemaltem Swirl-Design."
+  },
+  "technique": {
+    "en": "Soft pastel gel polish with hand-painted swirl art and a satin-gloss seal.",
+    "de": "Weiches Pastell-Gellack mit handgemaltem Swirl-Design und seidigem Glanz."
+  },
+  "estimatedDuration": "40 – 55 min",
+  "bookingHints": {
+    "charlottenburg": {
+      "en": "Book \"Shellac Complete\" on EasyWeek and add the design option for the swirl art.",
+      "de": "Buche „Shellac Complete“ auf EasyWeek und ergänze die Design-Option für das Swirl-Motiv."
+    },
+    "prenzlauerBerg": {
+      "en": "On Treatwell choose \"mit Gellack + eine Farbe\", add \"+ Medium Design\" for the swirls, then \"Nail Artist\" → \"Solana\".",
+      "de": "Wähle auf Treatwell „mit Gellack + eine Farbe“, ergänze „+ Medium Design“ für die Swirls, dann „Nail Artist“ → „Solana“."
+    }
+  },
+  "featured": false,
+  "order": 8,
+  "aspectVariant": "square"
+}
