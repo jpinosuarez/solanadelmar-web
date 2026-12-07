@@ -8,7 +8,8 @@ interface Props {
   locale?: Locale;
 }
 
-// TODO(handles): replace placeholder Instagram/TikTok URLs (en.json/de.json footer.instagramUrl / footer.tiktokUrl) once Solana confirms her final handles.
+// Social links: Instagram (real handle synced from i18n) + WhatsApp Business.
+// No short-form video platform link — Solana does not have an account there.
 const { locale = 'en' } = Astro.props;
 const ui = getUI(locale);
 const isEn = locale === 'en';
@@ -60,11 +61,6 @@ const linkClass =
         <li>
           <a href={ui.footer.instagramUrl} target="_blank" rel="noopener noreferrer" class={`${linkClass} inline-flex items-center gap-1.5`}>
             <SparkleIcon size={11} class="text-accent" />{ui.footer.instagram}
-          </a>
-        </li>
-        <li>
-          <a href={ui.footer.tiktokUrl} target="_blank" rel="noopener noreferrer" class={`${linkClass} inline-flex items-center gap-1.5`}>
-            <SparkleIcon size={11} class="text-accent" />{ui.footer.tiktok}
           </a>
         </li>
         <li>

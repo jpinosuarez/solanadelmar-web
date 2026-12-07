@@ -1,6 +1,6 @@
 import type { Locale } from '../i18n/ui';
 
-const DEFAULT_WHATSAPP_PHONE = '4900000000000';
+const DEFAULT_WHATSAPP_PHONE = '4915225391849';
 
 /**
  * Builds a privacy-friendly WhatsApp Click-to-Chat URL with a localized prefilled message.

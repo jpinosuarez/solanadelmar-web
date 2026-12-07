@@ -45,6 +45,9 @@ const KNOWS_ABOUT: readonly string[] = [
   'Nail Art',
 ];
 
+/** Verified public social profiles (Instagram only; no short-form video platform). */
+const SAME_AS: readonly string[] = ['https://www.instagram.com/solana.delmar/'];
+
 function trimTrailingSlash(url: string): string {
   return url.replace(/\/+$/, '');
 }
@@ -89,6 +92,7 @@ export function buildPersonSchemaGraph({
       url: origin,
       knowsLanguage: [...KNOWS_LANGUAGE],
       knowsAbout: [...KNOWS_ABOUT],
+      sameAs: [...SAME_AS],
       areaServed: {
         '@type': 'City',
         name: 'Berlin',

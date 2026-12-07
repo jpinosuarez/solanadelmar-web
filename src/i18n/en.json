@@ -166,10 +166,8 @@
     "impressum": "Impressum",
     "datenschutz": "Datenschutz",
     "instagram": "Instagram",
-    "tiktok": "TikTok",
     "whatsapp": "WhatsApp",
-    "instagramUrl": "https://www.instagram.com/",
-    "tiktokUrl": "https://www.tiktok.com/",
+    "instagramUrl": "https://www.instagram.com/solana.delmar/",
     "copyright": "© {year} Solana del Mar — All rights reserved."
   },
   "linksHub": {
@@ -195,42 +193,6 @@
     "waSub": "Send a reference photo & get the exact service to book",
     "waCta": "Ask Solana on WhatsApp",
     "externalNotice": "Opens an external booking or messaging provider."
-  },
-  "legal": {
-    "updated": "Last updated: January 2026",
-    "impressumTitle": "Impressum",
-    "impressumSubtitle": "Provider identification per § 5 DDG",
-    "datenschutzTitle": "Privacy Policy",
-    "datenschutzSubtitle": "Information per DSGVO Art. 13 & § 25 TDDDG",
-    "pendingNotice": "[PENDING LEGAL DETAILS — replace before go-live]",
-    "impressum": {
-      "nameLabel": "Name",
-      "nameValue": "[PENDING LEGAL DETAILS — Solana's full legal name]",
-      "addressLabel": "Address",
-      "addressValue": "[PENDING LEGAL DETAILS — citable German postal address]",
-      "emailLabel": "Email",
-      "emailValue": "[PENDING LEGAL DETAILS — direct contact email]",
-      "taxLabel": "Tax ID",
-      "taxValue": "[PENDING LEGAL DETAILS — Steuernummer / USt-IdNr.]",
-      "responsibleLabel": "Responsible for content",
-      "responsibleValue": "[PENDING LEGAL DETAILS — Solana del Mar]"
-    },
-    "datenschutz": {
-      "controllerHeading": "Controller",
-      "controllerBody": "[PENDING LEGAL DETAILS — Solana del Mar, citable address, contact email]",
-      "hostingHeading": "Hosting (Cloudflare)",
-      "hostingBody": "This website is delivered via Cloudflare Workers Static Assets. Processing is covered by a data processing agreement (DPA) with Cloudflare; server logs are processed to deliver the site securely.",
-      "fontsHeading": "Self-hosted fonts",
-      "fontsBody": "Fonts (Bricolage Grotesque, Manrope) are self-hosted locally. No requests are sent to Google Fonts or any external font CDN.",
-      "cookiesHeading": "No cookies & no tracking",
-      "cookiesBody": "No non-essential cookies, no analytics, no pixels. A sessionStorage flag ('lang-manual') stores only your manual language choice for the current tab; it is cleared when the tab is closed.",
-      "mapsHeading": "Maps",
-      "mapsBody": "Locations link to external Google Maps in a new tab. No map iframe is embedded, so no data is transferred until you click.",
-      "externalHeading": "External providers",
-      "externalBody": "Clicking EasyWeek, Treatwell, WhatsApp, Instagram or TikTok opens third-party services under their own privacy policies. Data is only transferred when you actively click.",
-      "rightsHeading": "Your rights",
-      "rightsBody": "You have the right to access, rectification, erasure, restriction, portability and objection. Contact the address in the Impressum to exercise them."
-    }
   },
   "notFound": {
     "code": "404",
